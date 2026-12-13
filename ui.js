@@ -1,4 +1,4 @@
-// Switchr: UI behaviors (mobile menu, theme toggle, scroll reveal, pointer spotlight, scrollspy).
+// Switchr: UI behaviors (mobile menu, theme toggle, scroll reveal, scrollspy).
 (function () {
   'use strict';
   var doc = document, root = doc.documentElement;
@@ -19,19 +19,19 @@
     });
   }
 
-  // ---- light / dark theme toggle (dark #0F1218 is default)
+  // ---- light / dark theme toggle (Dark Studio #0F1218 is default)
   all('[data-theme-toggle]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var light = root.getAttribute('data-theme') !== 'light';
       if (light) root.setAttribute('data-theme', 'light'); else root.removeAttribute('data-theme');
       try { localStorage.setItem('switchr.theme', light ? 'light' : 'dark'); } catch (e) { /* private mode */ }
       var meta = doc.querySelector('meta[name="theme-color"]');
-      if (meta) meta.setAttribute('content', light ? '#ffffff' : '#0F1218');
+      if (meta) meta.setAttribute('content', light ? '#F7F9FC' : '#0F1218');
     });
   });
   if (root.getAttribute('data-theme') === 'light') {
     var tc = doc.querySelector('meta[name="theme-color"]');
-    if (tc) tc.setAttribute('content', '#ffffff');
+    if (tc) tc.setAttribute('content', '#F7F9FC');
   }
 
   // ---- scroll reveal ([data-rv])
@@ -46,17 +46,6 @@
       });
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
     rv.forEach(function (el) { if (!el.classList.contains('is-in')) io.observe(el); });
-  }
-
-  // ---- cursor-tracked spotlight on bento tiles
-  if (window.matchMedia && window.matchMedia('(pointer: fine)').matches) {
-    all('.tile').forEach(function (tile) {
-      tile.addEventListener('pointermove', function (e) {
-        var r = tile.getBoundingClientRect();
-        tile.style.setProperty('--mx', (e.clientX - r.left) + 'px');
-        tile.style.setProperty('--my', (e.clientY - r.top) + 'px');
-      });
-    });
   }
 
   // ---- scrollspy for .side-nav and .doc-toc
