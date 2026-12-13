@@ -1,4 +1,4 @@
-// Switchr: UI behaviors (mobile menu, theme toggle, scroll reveal, pointer spotlight, scrollspy, click-to-copy).
+// Switchr: UI behaviors (mobile menu, theme toggle, scroll reveal, pointer spotlight, scrollspy).
 (function () {
   'use strict';
   var doc = document, root = doc.documentElement;
@@ -87,27 +87,5 @@
     }, { passive: true });
     window.addEventListener('resize', update);
     update();
-  });
-
-  // ---- click-to-copy color tokens (/brand/)
-  all('[data-copy-value]').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var value = btn.getAttribute('data-copy-value');
-      var label = btn.getAttribute('data-copy') || btn.textContent;
-      var done = function () {
-        btn.textContent = btn.getAttribute('data-copied') || label;
-        setTimeout(function () { btn.textContent = label; }, 1600);
-      };
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(value).then(done).catch(function () {});
-      } else {
-        var ta = doc.createElement('textarea');
-        ta.value = value; ta.setAttribute('readonly', '');
-        ta.style.position = 'fixed'; ta.style.opacity = '0';
-        doc.body.appendChild(ta); ta.select();
-        try { doc.execCommand('copy'); done(); } catch (e) { /* ignore */ }
-        doc.body.removeChild(ta);
-      }
-    });
   });
 })();
