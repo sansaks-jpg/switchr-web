@@ -34,14 +34,29 @@
       size_mb: null,
       min_macos: '14',
       notes: [
-        'Rilis pertama Switchr untuk macOS (Apple Silicon) dan lintas platform.',
+        'Rilis pertama Switchr untuk macOS (Apple Silicon) dan Linux x64.',
         'Komposisi GPU dengan Preview/Program bus, 8 kanal overlay, dan MultiView.',
         'Audio Mixer lengkap, streaming RTMP/SRT, rekaman, NDI®, dan Web Controller.'
       ],
       notes_en: [
-        'First release of Switchr for macOS (Apple Silicon) and cross-platform workflows.',
+        'First release of Switchr for macOS (Apple Silicon) and Linux x64 workflows.',
         'GPU-accelerated compositing with Preview/Program buses, 8 overlay channels, and MultiView.',
         'Full Audio Mixer, RTMP/SRT streaming, recording, NDI®, and Web Controller.'
+      ]
+    },
+    linux: {
+      version: '0.01',
+      url: RELEASES_LATEST,
+      size_mb: null,
+      notes: [
+        'Rilis pertama Switchr untuk Linux x64 (arsip .tar.gz) dengan akselerasi Vulkan/OpenGL.',
+        'Preview & Program bus dengan transisi Cut, Fade, Wipe, Stinger, dan T-Bar.',
+        'Audio Mixer 48 kHz Stereo (PipeWire / PulseAudio), streaming RTMP/SRT, dan rekaman lokal.'
+      ],
+      notes_en: [
+        'First release of Switchr for Linux x64 (.tar.gz archive) with Vulkan/OpenGL acceleration.',
+        'Preview & Program buses with Cut, Fade, Wipe, Stinger, and T-Bar transitions.',
+        '48 kHz Stereo Audio Mixer (PipeWire / PulseAudio), RTMP/SRT streaming, and local recording.'
       ]
     }
   };
@@ -79,12 +94,15 @@
     return T('Windows 10 build ' + build + ' atau lebih baru, 64-bit', 'Windows 10 build ' + build + ' or later, 64-bit');
   }
 
-  function applyRelease(card, rel, isWin) {
+  function applyRelease(card, rel, kind, includesLinux) {
     var pick = function (sel) {
       return Array.prototype.filter.call(card.querySelectorAll(sel), function (el) {
         return el.closest('[data-release]') === card;
       })[0] || null;
     };
+
+    var isWin = kind === 'windows';
+    var isLinux = kind === 'linux';
 
     var link = pick('[data-release-link]');
     if (link) {
@@ -96,13 +114,22 @@
     if (label) {
       label.textContent = label.getAttribute('data-ready') ||
         (isWin ? T('Download untuk Windows (.exe)', 'Download for Windows (.exe)')
+               : isLinux ? T('Download untuk Linux (.tar.gz)', 'Download for Linux (.tar.gz)')
                : T('Download untuk macOS (.dmg)', 'Download for macOS (.dmg)'));
     }
 
     var meta = pick('[data-release-meta]');
-    var req = isWin
-      ? windowsReq(rel && rel.min_windows)
-      : 'macOS ' + ((rel && rel.min_macos) || '14') + T(' atau lebih baru, Apple Silicon', ' or later, Apple Silicon');
+    var req;
+    if (isWin) {
+      req = windowsReq(rel && rel.min_windows);
+    } else if (isLinux) {
+      req = T('Linux x64 (.tar.gz · Vulkan / PipeWire)', 'Linux x64 (.tar.gz · Vulkan / PipeWire)');
+    } else if (includesLinux) {
+      req = 'macOS ' + ((rel && rel.min_macos) || '14') + '+ (Apple Silicon) & Linux x64';
+    } else {
+      req = 'macOS ' + ((rel && rel.min_macos) || '14') + T('+, Apple Silicon', '+, Apple Silicon');
+    }
+
     if (meta && rel && rel.version) {
       var parts = [T('Versi ', 'Version ') + rel.version];
       if (rel.size_mb) parts.push(rel.size_mb + ' MB');
@@ -134,11 +161,16 @@
     card.__switchrRelease = true;
     var kind = card.getAttribute('data-release') || 'macos';
     var isWin = kind === 'windows';
+    var isLinux = kind === 'linux';
+    var initialMeta = card.querySelector('[data-release-meta]');
+    var includesLinux = kind === 'macos-linux' || (
+      !isWin && !isLinux && initialMeta && /linux/i.test(initialMeta.textContent || '')
+    );
     var feedUrl = FEED_BASE + (isWin ? 'release-windows.json' : 'release.json');
-    var fallback = isWin ? FALLBACK.windows : FALLBACK.macos;
+    var fallback = isWin ? FALLBACK.windows : (isLinux ? FALLBACK.linux : FALLBACK.macos);
 
     // Immediately hydrate with v0.01 fallback so buttons are active right away
-    applyRelease(card, fallback, isWin);
+    applyRelease(card, fallback, kind, includesLinux);
 
     fetchFeed(feedUrl).then(function (rel) {
       if (rel && rel.version) {
@@ -151,7 +183,7 @@
           notes: (Array.isArray(rel.notes) && rel.notes.length) ? rel.notes : fallback.notes,
           notes_en: (Array.isArray(rel.notes_en) && rel.notes_en.length) ? rel.notes_en : fallback.notes_en
         };
-        applyRelease(card, merged, isWin);
+        applyRelease(card, merged, kind, includesLinux);
       }
     });
   }

@@ -4,7 +4,7 @@ Official static website and documentation portal for **Switchr** — Live Broadc
 
 ## Zero-Build Cloudflare Pages Deployment
 
-This repository contains pure static HTML, CSS, zero-dependency vanilla JavaScript, and official SVG assets ready for direct **Cloudflare Pages** deployment:
+This repository contains pure static HTML, CSS, zero-dependency vanilla JavaScript, and real application screenshots ready for direct **Cloudflare Pages** deployment:
 
 - **Framework preset:** None
 - **Build command:** *(leave empty)*
@@ -27,7 +27,6 @@ If the manifest is temporarily unreachable, the download cards fall back gracefu
 - `/comparison/` & `/en/comparison/` — Windows / macOS / Linux platform matrix
 - `/docs/` & `/en/docs/` — Documentation shell & core production guides
 - `/docs/changelog/` & `/en/docs/changelog/` — Official Switchr release history (`v0.01` First Release)
-- `/brand/` & `/en/brand/` — Official Switchr Brand Identity guidelines, copyable swatches & downloadable SVGs
 - `/kontak/` & `/en/kontak/` — Support & GitHub Issues intake
 - `/ketentuan/` & `/en/ketentuan/` — Terms of Use & NDI® / Open Source notices
 - `/404.html` — Broadcast SMPTE color bars 404 page
