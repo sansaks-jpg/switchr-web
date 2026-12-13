@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 588" width="1180" height="588">
+  <rect width="1180" height="588" fill="#0F1218"/>
+  <rect x="20" y="20" width="560" height="314" rx="10" fill="#161B24" stroke="#E84535" stroke-width="2"/>
+  <text x="38" y="48" fill="#E84535" font-family="JetBrains Mono,monospace" font-size="13" font-weight="700">REPLAY A · 50% SLOW-MO</text>
+  <rect x="34" y="62" width="532" height="258" rx="6" fill="#1A2230"/>
+  <text x="300" y="202" text-anchor="middle" fill="#5AA9F0" font-family="JetBrains Mono,monospace" font-size="22" font-weight="700">00:14:22.18</text>
+
+  <rect x="600" y="20" width="560" height="314" rx="10" fill="#161B24" stroke="#2EAD4B" stroke-width="2"/>
+  <text x="618" y="48" fill="#2EAD4B" font-family="JetBrains Mono,monospace" font-size="13" font-weight="700">REPLAY B · ANGLE 2 READY</text>
+  <rect x="614" y="62" width="532" height="258" rx="6" fill="#162220"/>
+  <text x="880" y="202" text-anchor="middle" fill="#2EAD4B" font-family="JetBrains Mono,monospace" font-size="22" font-weight="700">00:14:20.04</text>
+
+  <!-- Event Timeline & Speed Buttons -->
+  <rect x="20" y="352" width="1140" height="216" rx="10" fill="#161B24" stroke="#2A3344"/>
+  <text x="40" y="384" fill="#9CA8BC" font-family="Inter,sans-serif" font-size="12" font-weight="700" letter-spacing="1">MARKED EVENTS · 4 CAMERAS SYNCED</text>
+  <rect x="40" y="402" width="1100" height="44" rx="8" fill="#1E2532" stroke="#1E73BE"/>
+  <text x="58" y="429" fill="#F3F6FA" font-family="JetBrains Mono,monospace" font-size="13">EV 01 · 00:14:18 → 00:14:26 · Goal Highlight · CAM 1/2/3/4</text>
+  <rect x="40" y="456" width="1100" height="40" rx="8" fill="#1E2532" stroke="#2A3344"/>
+  <text x="58" y="481" fill="#9CA8BC" font-family="JetBrains Mono,monospace" font-size="13">EV 02 · 00:18:02 → 00:18:10 · Save Close-Up · CAM 2/3</text>
+  <rect x="40" y="510" width="120" height="38" rx="8" fill="#1E73BE"/>
+  <text x="100" y="534" text-anchor="middle" fill="#FFF" font-family="JetBrains Mono,monospace" font-size="13" font-weight="700">MARK 5s</text>
+  <rect x="172" y="510" width="120" height="38" rx="8" fill="#1E2532" stroke="#2A3344"/>
+  <text x="232" y="534" text-anchor="middle" fill="#F3F6FA" font-family="JetBrains Mono,monospace" font-size="13">25%</text>
+  <rect x="304" y="510" width="120" height="38" rx="8" fill="rgba(245,158,11,0.2)" stroke="#F59E0B"/>
+  <text x="364" y="534" text-anchor="middle" fill="#F59E0B" font-family="JetBrains Mono,monospace" font-size="13" font-weight="700">50%</text>
+  <rect x="436" y="510" width="120" height="38" rx="8" fill="#1E2532" stroke="#2A3344"/>
+  <text x="496" y="534" text-anchor="middle" fill="#F3F6FA" font-family="JetBrains Mono,monospace" font-size="13">100%</text>
+</svg>

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NDI® & Virtual Camera · Switchr Docs</title>
+<meta name="description" content="Use NDI® network video inputs/outputs and Switchr External Virtual Camera.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://switchr.pages.dev/en/docs/ndi-virtual-camera/">
+<link rel="alternate" hreflang="id" href="https://switchr.pages.dev/docs/ndi-virtual-camera/">
+<link rel="alternate" hreflang="en" href="https://switchr.pages.dev/en/docs/ndi-virtual-camera/">
+<link rel="alternate" hreflang="x-default" href="https://switchr.pages.dev/docs/ndi-virtual-camera/">
+<link rel="icon" href="../../../img/switchr-icon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Switchr">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="NDI® & Virtual Camera · Switchr Docs">
+<meta property="og:description" content="Use NDI® network video inputs/outputs and Switchr External Virtual Camera.">
+<meta property="og:url" content="https://switchr.pages.dev/en/docs/ndi-virtual-camera/">
+<meta property="og:image" content="https://switchr.pages.dev/brand/switchr-brand-board.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F1218">
+<meta name="color-scheme" content="dark light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="../../../theme.js"></script>
+<link rel="stylesheet" href="../../../site.css">
+<script src="../../../site.js" defer></script>
+<script src="../../../ui.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#isi">Skip to content</a>
+<header class="top" data-top>
+  <div class="wrap top-in">
+    <a class="logo" href="../../../en/" aria-label="Switchr, home"><svg viewBox="0 0 256 256" aria-hidden="true"><rect x="16" y="16" width="106" height="72" rx="10" fill="#2EAD4B"/><rect x="134" y="16" width="106" height="72" rx="10" fill="#E84535"/><rect x="16" y="102" width="66" height="62" rx="10" fill="#1E73BE"/><rect x="95" y="102" width="66" height="62" rx="10" fill="#1E73BE"/><rect x="174" y="102" width="66" height="62" rx="10" fill="#1E73BE"/><rect x="16" y="178" width="66" height="62" rx="10" fill="#F59E0B"/><rect x="95" y="178" width="66" height="62" rx="10" fill="#1E73BE"/><rect x="174" y="178" width="66" height="62" rx="10" fill="#1E73BE"/></svg><span class="logo-t"><b>Switchr</b> <small>Live Broadcast Production Switcher</small></span></a>
+    <nav class="nav" aria-label="Main"><a href="../../../en/feature/">Features</a><a href="../../../en/docs/" aria-current="page">Documentation</a><a href="../../../en/docs/changelog/">Changelog</a><a href="../../../en/kontak/">Contact</a></nav>
+    <div class="top-acts">
+      <a class="top-lang" href="../../../docs/ndi-virtual-camera/" hreflang="id" lang="id" title="Bahasa Indonesia" aria-label="Bahasa Indonesia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.9 5.2 3.9 8.5s-1.3 6.1-3.9 8.5c-2.6-2.4-3.9-5.2-3.9-8.5S9.4 5.9 12 3.5z"/></svg><span aria-hidden="true">ID</span></a>
+      <button class="top-theme" type="button" data-theme-toggle title="Toggle light or dark theme" aria-label="Toggle light or dark theme"><span class="ic-sun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></span><span class="ic-moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></span></button>
+      <a class="btn btn-primary btn-sm" href="../../../en/#unduh">Download</a>
+      <details class="nav-m">
+        <summary aria-label="Menu"><span class="ic-open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span><span class="ic-close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span></summary>
+        <div class="nav-panel">
+          <nav aria-label="Menu"><a href="../../../en/feature/">Features</a><a href="../../../en/docs/" aria-current="page">Documentation</a><a href="../../../en/docs/changelog/">Changelog</a><a href="../../../en/kontak/">Contact</a></nav>
+          <div class="nav-panel-b"><a href="../../../docs/ndi-virtual-camera/" hreflang="id" lang="id"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.9 5.2 3.9 8.5s-1.3 6.1-3.9 8.5c-2.6-2.4-3.9-5.2-3.9-8.5S9.4 5.9 12 3.5z"/></svg>Bahasa Indonesia</a><a href="../../../en/brand/">Brand Assets</a></div>
+        </div>
+      </details>
+    </div>
+  </div>
+</header>
+<div class="wrap doc-wrap">
+  <aside class="doc-side">
+    <details open><summary>Documentation menu</summary><p class="doc-group">Getting Started</p><ul><li><a href="../../../en/docs/">Switchr Documentation</a></li><li><a href="../../../en/docs/getting-started/">Getting Started & Requirements</a></li></ul><p class="doc-group">Production</p><ul><li><a href="../../../en/docs/inputs/">Inputs & Video Sources</a></li><li><a href="../../../en/docs/audio-mixer/">Audio Mixer & Buses</a></li><li><a href="../../../en/docs/switchr-call/">Switchr Call</a></li></ul><p class="doc-group">Output</p><ul><li><a href="../../../en/docs/streaming-recording/">Streaming & Recording</a></li><li><a href="../../../en/docs/ndi-virtual-camera/" aria-current="page">NDI® & Virtual Camera</a></li></ul><p class="doc-group">Control & Releases</p><ul><li><a href="../../../en/docs/tally-web-controller/">Tally & Web Controller</a></li><li><a href="../../../en/docs/shortcuts/">Shortcuts, MIDI & API</a></li><li><a href="../../../en/docs/changelog/">Changelog</a></li></ul></details>
+  </aside>
+  <main class="doc-main" id="isi">
+    <article class="doc">
+<h1>NDI® & Virtual Camera</h1>
+<p class="lead">Send and receive low-latency video over your local network and feed Switchr directly into conferencing apps.</p>
+
+<h2 id="ndi-in">Receiving NDI® Sources</h2>
+<p>Click <strong>+ Add Input › NDI®</strong> to discover all NDI® cameras, laptops, graphics machines, and mobile devices on your LAN. Switchr bundles the NDI® runtime on Windows — configure transport preference (TCP, RUDP, UDP) under <strong>Settings › NDI Input</strong>.</p>
+
+<h2 id="ndi-out">NDI® Outputs</h2>
+<p>Route Program, Preview, MultiView, or any individual input/audio bus out to the network across up to 8 independent outputs in <strong>Settings › Outputs / NDI</strong>.</p>
+
+<h2 id="vcam">Switchr External (Virtual Camera)</h2>
+<p>Click the <strong>External</strong> button on the bottom action bar to expose Switchr Program output as a standard webcam inside Zoom, Google Meet, Microsoft Teams, Discord, and OBS Studio at your project resolution and frame rate.</p>
+    </article>
+    <nav class="doc-pager" aria-label="Other pages"><a class="prev" href="../../../en/docs/streaming-recording/"><small>Previous</small>Streaming & Recording</a><a class="next" href="../../../en/docs/tally-web-controller/"><small>Next</small>Tally & Web Controller</a></nav>
+  </main>
+  <nav class="doc-toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#ndi-in">NDI® Inputs</a></li><li><a href="#ndi-out">NDI® Outputs</a></li><li><a href="#vcam">Virtual Camera</a></li></ul></nav>
+</div>
+<footer class="foot dk">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <a class="logo" href="../../../en/" aria-label="Switchr, home"><svg viewBox="0 0 256 256" aria-hidden="true"><rect x="16" y="16" width="106" height="72" rx="10" fill="#2EAD4B"/><rect x="134" y="16" width="106" height="72" rx="10" fill="#E84535"/><rect x="16" y="102" width="66" height="62" rx="10" fill="#1E73BE"/><rect x="95" y="102" width="66" height="62" rx="10" fill="#1E73BE"/><rect x="174" y="102" width="66" height="62" rx="10" fill="#1E73BE"/><rect x="16" y="178" width="66" height="62" rx="10" fill="#F59E0B"/><rect x="95" y="178" width="66" height="62" rx="10" fill="#1E73BE"/><rect x="174" y="178" width="66" height="62" rx="10" fill="#1E73BE"/></svg><span class="logo-t"><b>Switchr</b> <small>Live Broadcast Production Switcher</small></span></a>
+      <p>Live broadcast production switcher for Windows, macOS, and Linux.</p>
+    </div>
+    <div class="foot-col"><h2>Product</h2><ul>
+      <li><a href="../../../en/feature/">Features</a></li>
+      <li><a href="../../../en/#unduh">Download</a></li>
+      <li><a href="../../../en/comparison/">Windows, macOS &amp; Linux</a></li>
+      <li><a href="../../../en/docs/changelog/">Changelog</a></li>
+    </ul></div>
+    <div class="foot-col"><h2>Documentation</h2><ul>
+      <li><a href="../../../en/docs/">All Guides</a></li>
+      <li><a href="../../../en/docs/getting-started/">Getting Started</a></li>
+      <li><a href="../../../en/docs/ndi-virtual-camera/">NDI® &amp; Virtual Camera</a></li>
+      <li><a href="../../../en/kontak/">Contact &amp; Support</a></li>
+    </ul></div>
+    <div class="foot-col"><h2>Resources</h2><ul>
+      <li><a href="../../../en/brand/">Brand Assets</a></li>
+      <li><a href="../../../en/ketentuan/">Terms of Use</a></li>
+      <li><a href="https://github.com/sansaks-jpg/switchr-update/releases/latest" target="_blank" rel="noopener noreferrer">GitHub Releases</a></li>
+      <li><a href="https://github.com/sansaks-jpg/switchr-update/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a></li>
+    </ul></div>
+  </div>
+  <div class="wrap foot-base">
+    <p class="foot-tm">NDI® is a registered trademark of Vizrt NDI AB. Learn more at <a href="https://ndi.video/" target="_blank" rel="noopener noreferrer">ndi.video</a>.</p>
+    <span class="copy">© <span data-year>2026</span> Switchr</span>
+  </div>
+</footer>
+</body>
+</html>

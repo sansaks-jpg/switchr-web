@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844">
+  <rect width="390" height="844" fill="#0F1218"/>
+  <rect x="0" y="0" width="390" height="72" fill="#161B24"/>
+  <text x="24" y="46" fill="#F3F6FA" font-family="Inter,sans-serif" font-size="18" font-weight="800">Switchr Web</text>
+  <rect x="282" y="26" width="84" height="28" rx="6" fill="rgba(232,69,53,0.22)" stroke="#E84535"/>
+  <text x="324" y="45" text-anchor="middle" fill="#E84535" font-family="JetBrains Mono,monospace" font-size="12" font-weight="700">ON AIR</text>
+  <!-- Cut & Fade -->
+  <rect x="20" y="92" width="168" height="64" rx="12" fill="#1E73BE"/>
+  <text x="104" y="130" text-anchor="middle" fill="#FFF" font-family="Inter,sans-serif" font-size="18" font-weight="800">CUT</text>
+  <rect x="202" y="92" width="168" height="64" rx="12" fill="#1E2532" stroke="#3A465C"/>
+  <text x="286" y="130" text-anchor="middle" fill="#F3F6FA" font-family="Inter,sans-serif" font-size="18" font-weight="700">FADE</text>
+  <!-- Inputs Grid -->
+  <text x="24" y="192" fill="#9CA8BC" font-family="Inter,sans-serif" font-size="12" font-weight="700" letter-spacing="1">INPUTS</text>
+  <rect x="20" y="206" width="168" height="96" rx="12" fill="#2A1719" stroke="#E84535" stroke-width="2"/>
+  <text x="36" y="242" fill="#E84535" font-family="JetBrains Mono,monospace" font-size="12" font-weight="700">1 · PGM</text>
+  <text x="36" y="274" fill="#F3F6FA" font-family="Inter,sans-serif" font-size="16" font-weight="700">CAM 1 Host</text>
+
+  <rect x="202" y="206" width="168" height="96" rx="12" fill="#15281F" stroke="#2EAD4B" stroke-width="2"/>
+  <text x="218" y="242" fill="#2EAD4B" font-family="JetBrains Mono,monospace" font-size="12" font-weight="700">2 · PVW</text>
+  <text x="218" y="274" fill="#F3F6FA" font-family="Inter,sans-serif" font-size="16" font-weight="700">CAM 2 Wide</text>
+
+  <rect x="20" y="316" width="168" height="96" rx="12" fill="#161B24" stroke="#2A3344"/>
+  <text x="36" y="352" fill="#5AA9F0" font-family="JetBrains Mono,monospace" font-size="12">3 · NDI</text>
+  <text x="36" y="384" fill="#F3F6FA" font-family="Inter,sans-serif" font-size="16" font-weight="700">Guest Call</text>
+
+  <rect x="202" y="316" width="168" height="96" rx="12" fill="#161B24" stroke="#F59E0B"/>
+  <text x="218" y="352" fill="#F59E0B" font-family="JetBrains Mono,monospace" font-size="12">4 · OVL 1</text>
+  <text x="218" y="384" fill="#F3F6FA" font-family="Inter,sans-serif" font-size="16" font-weight="700">Lower Third</text>
+
+  <rect x="20" y="426" width="168" height="96" rx="12" fill="#161B24" stroke="#2A3344"/>
+  <text x="36" y="462" fill="#9CA8BC" font-family="JetBrains Mono,monospace" font-size="12">5 · PPTX</text>
+  <text x="36" y="494" fill="#F3F6FA" font-family="Inter,sans-serif" font-size="16" font-weight="700">Slide Deck</text>
+
+  <rect x="202" y="426" width="168" height="96" rx="12" fill="#161B24" stroke="#2A3344"/>
+  <text x="218" y="462" fill="#9CA8BC" font-family="JetBrains Mono,monospace" font-size="12">6 · REPLAY</text>
+  <text x="218" y="494" fill="#F3F6FA" font-family="Inter,sans-serif" font-size="16" font-weight="700">Replay A/B</text>
+</svg>

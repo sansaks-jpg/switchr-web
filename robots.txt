@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://switchr.pages.dev/sitemap.xml

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 787 448" width="787" height="448">
+  <rect width="787" height="448" fill="#0F1218"/>
+  <rect x="18" y="20" width="176" height="408" rx="10" fill="#161B24" stroke="#2A3344"/>
+  <rect x="34" y="38" width="144" height="42" rx="8" fill="#1E73BE"/>
+  <text x="106" y="64" text-anchor="middle" fill="#FFF" font-family="Inter,sans-serif" font-size="14" font-weight="700">CUT</text>
+  <rect x="34" y="92" width="144" height="36" rx="8" fill="#1E2532" stroke="#2A3344"/>
+  <text x="106" y="115" text-anchor="middle" fill="#F3F6FA" font-family="Inter,sans-serif" font-size="13" font-weight="600">FADE · 500ms</text>
+  <rect x="34" y="138" width="144" height="36" rx="8" fill="#1E2532" stroke="#2A3344"/>
+  <text x="106" y="161" text-anchor="middle" fill="#9CA8BC" font-family="Inter,sans-serif" font-size="13" font-weight="600">STINGER 1</text>
+  <rect x="98" y="194" width="16" height="164" rx="8" fill="#0F1218" stroke="#2A3344"/>
+  <rect x="101" y="256" width="10" height="98" rx="5" fill="#1E73BE"/>
+  <rect x="64" y="244" width="84" height="28" rx="7" fill="#262F40" stroke="#3A465C" stroke-width="1.5"/>
+  <rect x="34" y="376" width="144" height="36" rx="8" fill="rgba(232,69,53,0.18)" stroke="#E84535"/>
+  <text x="106" y="399" text-anchor="middle" fill="#E84535" font-family="JetBrains Mono,monospace" font-size="12" font-weight="700">FTB</text>
+  <!-- Program Monitor -->
+  <rect x="214" y="20" width="555" height="408" rx="10" fill="#161B24" stroke="#E84535" stroke-width="2"/>
+  <rect x="214" y="20" width="555" height="36" rx="10" fill="#2D1A1C"/>
+  <circle cx="234" cy="38" r="5" fill="#E84535"/>
+  <text x="248" y="43" fill="#F3F6FA" font-family="Inter,sans-serif" font-size="13" font-weight="700">PROGRAM OUTPUT · OVERLAY 1 &amp; 2 ACTIVE</text>
+  <rect x="230" y="70" width="523" height="340" rx="6" fill="#141923"/>
+  <circle cx="492" cy="194" r="58" fill="#262F40"/>
+  <path d="M396 362 C396 276 588 276 588 362 Z" fill="#1E73BE" opacity="0.72"/>
+  <rect x="252" y="328" width="320" height="62" rx="8" fill="rgba(15,18,24,0.9)" stroke="#F59E0B"/>
+  <rect x="252" y="328" width="7" height="62" rx="3" fill="#F59E0B"/>
+  <text x="274" y="354" fill="#F3F6FA" font-family="Inter,sans-serif" font-size="16" font-weight="700">KEYNOTE PRESENTATION</text>
+  <text x="274" y="376" fill="#9CA8BC" font-family="JetBrains Mono,monospace" font-size="12">DSK 1 · LOWER THIRD · LIVE</text>
+  <rect x="646" y="86" width="88" height="28" rx="6" fill="rgba(232,69,53,0.22)" stroke="#E84535"/>
+  <text x="690" y="105" text-anchor="middle" fill="#E84535" font-family="JetBrains Mono,monospace" font-size="12" font-weight="700">● LIVE</text>
+</svg>
