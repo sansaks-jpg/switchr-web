@@ -18,7 +18,7 @@ This repository contains pure static HTML, CSS, zero-dependency vanilla JavaScri
 - Cross-platform manifest: `https://raw.githubusercontent.com/sansaks-jpg/switchr-update/main/release.json`
 - Releases page: `https://github.com/sansaks-jpg/switchr-update/releases/latest`
 
-If the manifest is temporarily unreachable, the download cards fall back gracefully to **v0.1** metadata.
+If the manifest is temporarily unreachable, the download cards fall back gracefully to **v0.03** metadata.
 
 ## Structure
 
@@ -26,7 +26,7 @@ If the manifest is temporarily unreachable, the download cards fall back gracefu
 - `/feature/` & `/en/feature/` — Feature specifications & comparison table
 - `/comparison/` & `/en/comparison/` — Windows / macOS / Linux platform matrix
 - `/docs/` & `/en/docs/` — Documentation shell & core production guides
-- `/docs/changelog/` & `/en/docs/changelog/` — Official Switchr release history (`v0.1`, `v0.01`)
+- `/docs/changelog/` & `/en/docs/changelog/` — Official Switchr release history (`v0.03`, `v0.01`)
 - `/kontak/` & `/en/kontak/` — Support & GitHub Issues intake
 - `/ketentuan/` & `/en/ketentuan/` — Terms of Use & NDI® / Open Source notices
 - `/404.html` — Broadcast SMPTE color bars 404 page

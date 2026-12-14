@@ -7,19 +7,19 @@
   var FEED_BASE = 'https://raw.githubusercontent.com/sansaks-jpg/switchr-update/main/';
 
   var DIRECT_URLS = {
-    windows: 'https://github.com/sansaks-jpg/switchr-update/releases/download/v0.1/Switchr-Setup-win-x64.exe',
-    'windows-portable': 'https://github.com/sansaks-jpg/switchr-update/releases/download/v0.1/Switchr-Portable-win-x64.zip',
-    macos: 'https://github.com/sansaks-jpg/switchr-update/releases/download/v0.1/Switchr-macos-arm64.dmg',
-    linux: 'https://github.com/sansaks-jpg/switchr-update/releases/download/v0.1/Switchr-linux-x64.tar.gz'
+    windows: 'https://github.com/sansaks-jpg/switchr-update/releases/download/v0.03/Switchr-Setup-win-x64.exe',
+    'windows-portable': 'https://github.com/sansaks-jpg/switchr-update/releases/download/v0.03/Switchr-Portable-win-x64.zip',
+    macos: 'https://github.com/sansaks-jpg/switchr-update/releases/download/v0.03/Switchr-macos-arm64.dmg',
+    linux: 'https://github.com/sansaks-jpg/switchr-update/releases/download/v0.03/Switchr-linux-x64.tar.gz'
   };
 
   var FALLBACK = {
     windows: {
-      version: '0.1',
+      version: '0.03',
       url: DIRECT_URLS.windows,
       portable_url: DIRECT_URLS['windows-portable'],
       size_mb: null,
-      min_windows: '10.0.19041',
+      min_windows: '10.0.039041',
       notes: [
         'Dukungan native vMix Virtual Set (UV-map 16-bit, shader D3D11, animasi kamera F/M/S/C) + 5 template bawaan.',
         'Integrasi Zoom setara vMix: satu rapat multi-video, parser tautan undangan, anggaran resolusi 34-unit, grup Auto Mix-Minus, dan Zoom Manager.',
@@ -34,15 +34,15 @@
       ]
     },
     'windows-portable': {
-      version: '0.1',
+      version: '0.03',
       url: DIRECT_URLS['windows-portable'],
       size_mb: null,
-      min_windows: '10.0.19041',
+      min_windows: '10.0.039041',
       notes: [],
       notes_en: []
     },
     macos: {
-      version: '0.1',
+      version: '0.03',
       url: DIRECT_URLS.macos,
       size_mb: null,
       min_macos: '14',
@@ -58,7 +58,7 @@
       ]
     },
     linux: {
-      version: '0.1',
+      version: '0.03',
       url: DIRECT_URLS.linux,
       size_mb: null,
       notes: [
@@ -125,7 +125,7 @@
   }
 
   function windowsReq(min) {
-    var build = Number(String(min || '10.0.19041').split('.')[2] || 19041);
+    var build = Number(String(min || '10.0.039041').split('.')[2] || 19041);
     if (build >= 22000) return T('Windows 11 atau lebih baru, 64-bit', 'Windows 11 or later, 64-bit');
     if (build === 19041) return T('Windows 10 (2004+) / 11, 64-bit', 'Windows 10 (2004+) / 11, 64-bit');
     return T('Windows 10 build ' + build + '+, 64-bit', 'Windows 10 build ' + build + '+, 64-bit');
