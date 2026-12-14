@@ -7,15 +7,15 @@
   var FEED_BASE = 'https://raw.githubusercontent.com/sansaks-jpg/switchr-update/main/';
 
   var DIRECT_URLS = {
-    windows: 'https://github.com/sansaks-jpg/switchr-update/releases/download/v0.02/Switchr-Setup-win-x64.exe',
-    'windows-portable': 'https://github.com/sansaks-jpg/switchr-update/releases/download/v0.02/Switchr-Portable-win-x64.zip',
-    macos: 'https://github.com/sansaks-jpg/switchr-update/releases/download/v0.02/Switchr-macos-arm64.dmg',
-    linux: 'https://github.com/sansaks-jpg/switchr-update/releases/download/v0.02/Switchr-linux-x64.tar.gz'
+    windows: 'https://github.com/sansaks-jpg/switchr-update/releases/download/v0.1/Switchr-Setup-win-x64.exe',
+    'windows-portable': 'https://github.com/sansaks-jpg/switchr-update/releases/download/v0.1/Switchr-Portable-win-x64.zip',
+    macos: 'https://github.com/sansaks-jpg/switchr-update/releases/download/v0.1/Switchr-macos-arm64.dmg',
+    linux: 'https://github.com/sansaks-jpg/switchr-update/releases/download/v0.1/Switchr-linux-x64.tar.gz'
   };
 
   var FALLBACK = {
     windows: {
-      version: '0.02',
+      version: '0.1',
       url: DIRECT_URLS.windows,
       portable_url: DIRECT_URLS['windows-portable'],
       size_mb: null,
@@ -34,7 +34,7 @@
       ]
     },
     'windows-portable': {
-      version: '0.02',
+      version: '0.1',
       url: DIRECT_URLS['windows-portable'],
       size_mb: null,
       min_windows: '10.0.19041',
@@ -42,7 +42,7 @@
       notes_en: []
     },
     macos: {
-      version: '0.02',
+      version: '0.1',
       url: DIRECT_URLS.macos,
       size_mb: null,
       min_macos: '14',
@@ -58,7 +58,7 @@
       ]
     },
     linux: {
-      version: '0.02',
+      version: '0.1',
       url: DIRECT_URLS.linux,
       size_mb: null,
       notes: [
