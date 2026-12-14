@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Switchr Features · Live Production Switcher</title>
-<meta name="description" content="Complete technical specification of Switchr: multi-source inputs, Preview/Program switching with T-Bar, Master + A–G audio mixer, 8 DSK overlays, multi-destination streaming, NDI®, Switchr Call, and Tally.">
+<title>Switchr Features &amp; Comparison</title>
+<meta name="description" content="Technical specification of Switchr: Preview/Program switching, 8 overlays, multi-bus audio mixer, NDI®, Switchr Call, Instant Replay, and Tally.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://switchr.pages.dev/en/feature/">
 <link rel="alternate" hreflang="id" href="https://switchr.pages.dev/feature/">
@@ -14,8 +14,8 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Switchr">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Switchr Features · Live Production Switcher">
-<meta property="og:description" content="Complete technical specification of Switchr: multi-source inputs, Preview/Program switching with T-Bar, Master + A–G audio mixer, 8 DSK overlays, multi-destination streaming, NDI®, Switchr Call, and Tally.">
+<meta property="og:title" content="Switchr Features &amp; Comparison">
+<meta property="og:description" content="Technical specification of Switchr: Preview/Program switching, 8 overlays, multi-bus audio mixer, NDI®, Switchr Call, Instant Replay, and Tally.">
 <meta property="og:url" content="https://switchr.pages.dev/en/feature/">
 <meta property="og:image" content="https://switchr-b5u.pages.dev/img/switchr-hero-ui.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -32,271 +32,90 @@
 <body>
 <a class="skip" href="#isi">Skip to content</a>
 <header class="top" data-top>
-  <div class="util-bar">
-    <div class="wrap in util-bar-in">
-      <span class="mono">Windows · macOS · Linux</span>
-      <span class="util-badge">100% Free · No Watermark</span>
-      <span class="util-links"><a class="mono" href="../../en/docs/changelog/">v0.01</a> · <a href="../../en/docs/">Docs</a></span>
-    </div>
-  </div>
-  <div class="wrap in top-in">
-    <a class="logo brand" href="../../en/" aria-label="Switchr, home"><svg viewBox="0 0 256 256" aria-hidden="true"><rect x="16" y="16" width="106" height="72" rx="10" fill="#2EAD4B"/><rect x="134" y="16" width="106" height="72" rx="10" fill="#E84535"/><rect x="16" y="102" width="66" height="62" rx="10" fill="#1E73BE"/><rect x="95" y="102" width="66" height="62" rx="10" fill="#1E73BE"/><rect x="174" y="102" width="66" height="62" rx="10" fill="#1E73BE"/><rect x="16" y="178" width="66" height="62" rx="10" fill="#F59E0B"/><rect x="95" y="178" width="66" height="62" rx="10" fill="#1E73BE"/><rect x="174" y="178" width="66" height="62" rx="10" fill="#1E73BE"/></svg><span class="logo-t"><b>Switchr</b> <small>Live Production Switcher</small></span></a>
-    <nav class="nav" aria-label="Main">
-      <a href="../../en/feature/" aria-current="page">Features</a>
-      <a href="../../en/comparison/">Comparison</a>
-      <a href="../../en/docs/">Docs</a>
-      <a href="../../en/kontak/">Contact</a>
-    </nav>
+  <div class="wrap top-in">
+    <a class="logo" href="../../en/" aria-label="Switchr, home"><svg viewBox="0 0 256 256" aria-hidden="true"><rect x="16" y="16" width="106" height="72" rx="10" fill="#2EAD4B"/><rect x="134" y="16" width="106" height="72" rx="10" fill="#E84535"/><rect x="16" y="102" width="66" height="62" rx="10" fill="#1E73BE"/><rect x="95" y="102" width="66" height="62" rx="10" fill="#1E73BE"/><rect x="174" y="102" width="66" height="62" rx="10" fill="#1E73BE"/><rect x="16" y="178" width="66" height="62" rx="10" fill="#F59E0B"/><rect x="95" y="178" width="66" height="62" rx="10" fill="#1E73BE"/><rect x="174" y="178" width="66" height="62" rx="10" fill="#1E73BE"/></svg><span class="logo-t"><b>Switchr</b> <small>Live Broadcast Production Switcher</small></span></a>
+    <nav class="nav" aria-label="Main"><a href="../../en/feature/" aria-current="page">Features</a><a href="../../en/docs/">Documentation</a><a href="../../en/docs/changelog/">Changelog</a><a href="../../en/kontak/">Contact</a></nav>
     <div class="top-acts">
       <a class="top-lang" href="../../feature/" hreflang="id" lang="id" title="Bahasa Indonesia" aria-label="Bahasa Indonesia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.9 5.2 3.9 8.5s-1.3 6.1-3.9 8.5c-2.6-2.4-3.9-5.2-3.9-8.5S9.4 5.9 12 3.5z"/></svg><span aria-hidden="true">ID</span></a>
       <button class="top-theme" type="button" data-theme-toggle title="Toggle light or dark theme" aria-label="Toggle light or dark theme"><span class="ic-sun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></span><span class="ic-moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></span></button>
-      <a class="btn btn-primary btn-sm" href="../../en/#unduh">Download Free</a>
+      <a class="btn btn-primary btn-sm" href="../../en/#unduh">Download</a>
       <details class="nav-m">
         <summary aria-label="Menu"><span class="ic-open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span><span class="ic-close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span></summary>
         <div class="nav-panel">
-          <nav aria-label="Menu">
-            <a href="../../en/feature/" aria-current="page">Features</a>
-            <a href="../../en/comparison/">Comparison</a>
-            <a href="../../en/docs/">Docs</a>
-            <a href="../../en/kontak/">Contact</a>
-          </nav>
-          <div class="nav-panel-b">
-            <a href="../../feature/" hreflang="id" lang="id"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.9 5.2 3.9 8.5s-1.3 6.1-3.9 8.5c-2.6-2.4-3.9-5.2-3.9-8.5S9.4 5.9 12 3.5z"/></svg>Bahasa Indonesia</a>
-            <a class="btn btn-primary btn-sm" href="../../en/#unduh">Download Free</a>
-          </div>
+          <nav aria-label="Menu"><a href="../../en/feature/" aria-current="page">Features</a><a href="../../en/docs/">Documentation</a><a href="../../en/docs/changelog/">Changelog</a><a href="../../en/kontak/">Contact</a></nav>
+          <div class="nav-panel-b"><a href="../../feature/" hreflang="id" lang="id"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.9 5.2 3.9 8.5s-1.3 6.1-3.9 8.5c-2.6-2.4-3.9-5.2-3.9-8.5S9.4 5.9 12 3.5z"/></svg>Bahasa Indonesia</a></div>
         </div>
       </details>
     </div>
   </div>
 </header>
-
 <main id="isi">
-  <header class="page-hero dk">
-    <div class="wrap in">
-      <p class="hero-eyebrow"><span class="tally-dot is-pgm" aria-hidden="true"></span><span class="mono">TECHNICAL SPECIFICATIONS · v0.01 · WIN / MAC / LINUX</span></p>
-      <h1>Switchr Features</h1>
-      <p class="lead">A broadcast-grade desktop production switcher with Preview/Program buses, 8 DSK overlay channels, 48 kHz multi-bus audio mixing (Master + Buses A–G), NDI®/SRT, MultiCorder, Switchr Call, and Web Tally — completely free with no watermarks.</p>
-      <div class="hero-cta">
-        <a class="btn btn-primary btn-lg" href="../../en/#unduh">Download Free</a>
-        <a class="btn btn-ghost btn-lg" href="../../en/comparison/">Compare vs OBS &amp; vMix</a>
-      </div>
-    </div>
-  </header>
-
-  <nav class="jump-bar" aria-label="Feature categories">
-    <div class="wrap in jump-bar-in">
-      <a class="jump-link" href="#inputs">Inputs</a>
-      <a class="jump-link" href="#switching">Switching</a>
-      <a class="jump-link" href="#audio">Audio</a>
-      <a class="jump-link" href="#overlays">Overlays &amp; Graphics</a>
-      <a class="jump-link" href="#streaming">Streaming &amp; NDI®</a>
-      <a class="jump-link" href="#call-tally">Switchr Call &amp; Tally</a>
-    </div>
-  </nav>
-
-  <section class="sec" id="inputs" aria-labelledby="h-inputs">
-    <div class="wrap in">
-      <div class="sec-head">
-        <p class="sec-kicker mono">01 · INPUT DECK &amp; SIGNAL SOURCES</p>
-        <h2 id="h-inputs">Multi-Source Inputs &amp; Real-Time Tally</h2>
-        <p class="sec-lead">Combine physical cameras, media playlists, slide decks, live web pages, and NDI®/SRT network feeds in a single input deck with unmistakable PVW/LIVE tally indicators.</p>
-      </div>
-      <div class="monitor-frame" data-rv>
-        <div class="monitor-bar">
-          <span class="monitor-dots"><span class="tally-dot is-pvw" aria-hidden="true"></span><span class="tally-dot is-pgm" aria-hidden="true"></span><span class="mono">INPUT DECK · PVW / LIVE TALLY</span></span>
-          <button class="btn btn-ghost btn-sm" type="button" data-lightbox="../../img/switchr-bento-inputs.webp" data-lightbox-caption="Switchr Input Deck with per-source Preview (green) and Program (red) tally status">Enlarge</button>
-        </div>
-        <div class="shot-strip">
-          <img src="../../img/switchr-bento-inputs.webp" width="914" height="176" loading="lazy" alt="Switchr Input Deck showing green PVW and red LIVE tally indicators" data-lightbox="../../img/switchr-bento-inputs.webp" data-lightbox-caption="Switchr Input Deck with per-source Preview (green) and Program (red) tally status">
-        </div>
-      </div>
-      <dl class="spec-rows">
-        <div><dt>Cameras &amp; Capture Cards</dt><dd><strong>USB, HDMI/SDI, and Blackmagic DeckLink:</strong> Capture via Media Foundation, DirectShow, and DeckLink (Windows), AVFoundation (macOS), and V4L2/FFmpeg (Linux) with automatic frame-rate matching.</dd></div>
-        <div><dt>Media, Images &amp; Playlists</dt><dd><strong>Production-ready playback:</strong> Play MP4, MOV, MKV, WebM, ProRes, PNG/JPEG/WebP stills, image sequences, and sequential video/audio playlists with direct transport controls.</dd></div>
-        <div><dt>PowerPoint &amp; Web Browser</dt><dd><strong>Native slide &amp; web overlays:</strong> Step through slides directly from the switcher deck, plus embedded Chromium/WebView2 browser inputs with isolated per-input audio control.</dd></div>
-        <div><dt>NDI® &amp; SRT Network Inputs</dt><dd><strong>Low-latency IP feeds:</strong> Receive NDI® sources with bundled NDI® SDK runtime alongside SRT Caller/Listener streams with passphrase encryption.</dd></div>
-      </dl>
-      <p class="spec-guide"><span>Guides</span><a href="../../en/docs/inputs/">Full Inputs Guide<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
-    </div>
-  </section>
-
-  <section class="sec sec-alt" id="switching" aria-labelledby="h-switching">
-    <div class="wrap in">
-      <div class="sec-head">
-        <p class="sec-kicker mono">02 · PROGRAM / PREVIEW &amp; TRANSITIONS</p>
-        <h2 id="h-switching">Broadcast Switching, T-Bar &amp; Instant Replay</h2>
-        <p class="sec-lead">Control-room ergonomics with dedicated green Preview and red Program monitors, quick transition buttons, a manual T-Bar, and secondary Mix buses.</p>
-      </div>
-      <div class="monitor-frame" data-rv>
-        <div class="monitor-bar">
-          <span class="monitor-dots"><span class="tally-dot is-pvw" aria-hidden="true"></span><span class="tally-dot is-pgm" aria-hidden="true"></span><span class="mono">SWITCHR · DUAL PVW / PGM MONITORS</span></span>
-          <button class="btn btn-ghost btn-sm" type="button" data-lightbox="../../img/switchr-bento-switcher.webp" data-lightbox-caption="Switchr dual Preview (PVW) and Program (PGM) monitors with Cut, Fade, Wipe, and T-Bar controls">Enlarge</button>
-        </div>
-        <div class="shot-frame">
-          <img src="../../img/switchr-bento-switcher.webp" width="2400" height="924" loading="lazy" alt="Switchr Preview and Program dual monitors with transition buttons and T-Bar" data-lightbox="../../img/switchr-bento-switcher.webp" data-lightbox-caption="Switchr dual Preview (PVW) and Program (PGM) monitors with Cut, Fade, Wipe, and T-Bar controls">
-        </div>
-      </div>
-      <div class="monitor-frame" data-rv style="margin-top:16px">
-        <div class="monitor-bar">
-          <span class="monitor-dots"><span class="tally-dot is-pgm" aria-hidden="true"></span><span class="mono">TRANSITION &amp; MEDIA CONTROL BAR</span></span>
-          <button class="btn btn-ghost btn-sm" type="button" data-lightbox="../../img/switchr-bento-transitions.webp" data-lightbox-caption="Switchr transition triggers, DSK overlay bar, and media transport controls">Enlarge</button>
-        </div>
-        <div class="shot-strip">
-          <img src="../../img/switchr-bento-transitions.webp" width="1793" height="132" loading="lazy" alt="Switchr transition and media control strip" data-lightbox="../../img/switchr-bento-transitions.webp" data-lightbox-caption="Switchr transition triggers, DSK overlay bar, and media transport controls">
-        </div>
-      </div>
-      <dl class="spec-rows">
-        <div><dt>Native Preview &amp; Program</dt><dd><strong>Zero-guesswork switching:</strong> Cue cameras, graphics, and transitions on Preview (green) before taking them live to Program (red) with consistent on-air status indicators.</dd></div>
-        <div><dt>Transitions &amp; Manual T-Bar</dt><dd><strong>Cut, Fade, Dip, Wipe, Slide, Zoom, Cube, Stinger:</strong> Set exact durations in milliseconds, ride transitions manually with the T-Bar, and close segments with Fade to Black (FTB).</dd></div>
-        <div><dt>Input Mix (Secondary Buses)</dt><dd><strong>Independent venue feeds:</strong> Create additional Mix buses with their own Preview/Program switching for stage LED walls, venue projectors, or clean recording feeds.</dd></div>
-        <div><dt>Instant Replay &amp; Presets</dt><dd><strong>Built-in replay &amp; recovery:</strong> Roll instant highlights from the live camera buffer and store full show setups in portable preset files with session recovery and multi-step undo.</dd></div>
-      </dl>
+<header class="page-hero"><div class="wrap">
+  <h1>Switchr Features</h1>
+  <p class="lead">Multi-camera switching, audio mixing, graphics, and multi-destination streaming in one desktop app. Check <a href="../../en/comparison/">Windows, macOS, and Linux parity</a>.</p>
+</div></header>
+<div class="wrap split">
+  <nav class="side-nav" aria-label="Feature categories"><p>Categories</p><ul><li><a href="#produksi">Production</a></li><li><a href="#input">Inputs</a></li><li><a href="#audio">Audio Mixer</a></li><li><a href="#output">Streaming, Recording &amp; Output</a></li><li><a href="#kontrol">Control &amp; Tally</a></li><li><a href="#perbandingan">Comparison</a></li></ul></nav>
+  <div class="spec-body">
+    <section class="spec-sec" id="produksi" aria-labelledby="h-produksi">
+      <h2 id="h-produksi">Production</h2>
+      <dl class="spec-rows"><div><dt>Preview &amp; Program</dt><dd>Dedicated green Preview and red Program monitors with Cut, Fade, Dip, Wipe, Slide, Zoom, Cube, and Stinger transitions, manual T-Bar, and Fade to Black.</dd></div><div><dt>Overlays (DSK 1–8)</dt><dd>Eight independent overlay channels for lower thirds, station logos, bugs, and tickers with per-channel transition timing.</dd></div><div><dt>Input Mix</dt><dd>Secondary Mix buses with independent Preview/Program switching for LED walls, stage projectors, or clean feeds.</dd></div><div><dt>Titles &amp; Data Sources</dt><dd>Lower thirds, timers, clocks, and tickers bound directly to CSV, Excel, Google Sheets, JSON, XML, or RSS data.</dd></div><div><dt>Presets &amp; Undo</dt><dd>Save full show setups in portable preset files with session recovery and multi-step undo.</dd></div></dl>
       <p class="spec-guide"><span>Guides</span><a href="../../en/docs/getting-started/">Getting Started<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
-    </div>
-  </section>
-
-  <section class="sec" id="audio" aria-labelledby="h-audio">
-    <div class="wrap in">
-      <div class="sec-head">
-        <p class="sec-kicker mono">03 · 48 KHZ MULTI-BUS AUDIO</p>
-        <h2 id="h-audio">Audio Mixer (Master + Buses A–G) &amp; Per-Channel DSP</h2>
-        <p class="sec-lead">Integrated broadcast audio console without brittle virtual-cable workarounds — 8 independent routing buses, real-time peak meters, and per-channel DSP.</p>
-      </div>
-      <div class="showcase-card" data-rv>
-        <div class="monitor-frame">
-          <div class="monitor-bar">
-            <span class="monitor-dots"><span class="tally-dot is-pvw" aria-hidden="true"></span><span class="mono">AUDIO MIXER · 48 KHZ · MASTER + A–G</span></span>
-            <button class="btn btn-ghost btn-sm" type="button" data-lightbox="../../img/switchr-bento-mixer.webp" data-lightbox-caption="Switchr 48 kHz Audio Mixer with per-channel faders, Master + A–G bus routing, and peak meters">Enlarge</button>
-          </div>
-          <div class="shot-compact">
-            <img src="../../img/switchr-bento-mixer.webp" width="677" height="360" loading="lazy" alt="Switchr 48 kHz Audio Mixer with faders and Master plus Buses A through G routing" data-lightbox="../../img/switchr-bento-mixer.webp" data-lightbox-caption="Switchr 48 kHz Audio Mixer with per-channel faders, Master + A–G bus routing, and peak meters">
-          </div>
-        </div>
-        <dl class="spec-rows">
-          <div><dt>Master + 7 Auxiliary Buses (A–G)</dt><dd><strong>Real production routing:</strong> Route any input to Master and Buses A–G for guest mix-minus returns, PA room feeds, alternate language commentary, or isolated record stems.</dd></div>
-          <div><dt>Per-Channel Broadcast DSP</dt><dd><strong>Full processing chain:</strong> Gain, pan, 3-band EQ, compressor, noise gate, and millisecond audio delay sync to lock lip-sync on HDMI/SDI cameras.</dd></div>
-          <div><dt>Solo/PFL &amp; Audio-Follows-Video</dt><dd><strong>Precision operator monitoring:</strong> Audition sources on headphones via Solo/PFL before going live, and enable AFV so audio automatically follows camera cuts.</dd></div>
-          <div><dt>Native OS Audio Backends</dt><dd><strong>Low-latency cross-platform audio:</strong> WASAPI low-latency on Windows, CoreAudio on macOS, and PipeWire/PulseAudio on Linux.</dd></div>
-        </dl>
-      </div>
+    </section><section class="spec-sec" id="input" aria-labelledby="h-input">
+      <h2 id="h-input">Inputs</h2>
+      <dl class="spec-rows"><div><dt>Cameras &amp; Capture Cards</dt><dd>USB webcams, HDMI/SDI capture cards, and Blackmagic DeckLink devices with automatic frame-rate matching.</dd></div><div><dt>Media &amp; Playlists</dt><dd>MP4, MOV, MKV, WebM, ProRes, PNG/JPEG/WebP images, image sequences, and sequential video/audio playlists.</dd></div><div><dt>PowerPoint &amp; Web Browser</dt><dd>Slide decks with next/previous navigation, plus embedded Chromium/WebView2 browser inputs with per-input audio.</dd></div><div><dt>NDI® &amp; SRT</dt><dd>Low-latency NDI® network sources and SRT Caller/Listener streams with passphrase encryption.</dd></div><div><dt>Switchr Call</dt><dd>Remote guest video and audio over browser links with automatic mix-minus return.</dd></div></dl>
+      <p class="spec-guide"><span>Guides</span><a href="../../en/docs/inputs/">Inputs Guide<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="../../en/docs/switchr-call/">Switchr Call<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+    </section><section class="spec-sec" id="audio" aria-labelledby="h-audio">
+      <h2 id="h-audio">Audio Mixer</h2>
+      <dl class="spec-rows"><div><dt>Master + Buses A–G</dt><dd>Route any input to Master and up to seven auxiliary buses (A–G) for mix-minus, PA feeds, and separate stream or record mixes.</dd></div><div><dt>Per-Channel DSP</dt><dd>Gain, pan, 3-band EQ, compressor, noise gate, audio delay sync, Solo/PFL monitoring, and Audio-Follows-Video (AFV).</dd></div></dl>
       <p class="spec-guide"><span>Guides</span><a href="../../en/docs/audio-mixer/">Audio Mixer Guide<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
-    </div>
-  </section>
-
-  <section class="sec sec-alt" id="overlays" aria-labelledby="h-overlays">
-    <div class="wrap in">
-      <div class="sec-head">
-        <p class="sec-kicker mono">04 · DSK 1–8 &amp; LIVE DATA SOURCES</p>
-        <h2 id="h-overlays">Overlays (DSK 1–8), Graphics &amp; GPU Compositing</h2>
-        <p class="sec-lead">Layer up to eight simultaneous downstream key channels over Program with 16-bit RGBA GPU compositing (Direct3D 11 + HLSL on Windows) and live external data bindings.</p>
-      </div>
-      <div class="monitor-frame" data-rv>
-        <div class="monitor-bar">
-          <span class="monitor-dots"><span class="tally-dot is-pvw" aria-hidden="true"></span><span class="tally-dot is-pgm" aria-hidden="true"></span><span class="mono">SWITCHR · WIPE TRANSITION &amp; GPU COMPOSITING</span></span>
-          <button class="btn btn-ghost btn-sm" type="button" data-lightbox="../../img/switchr-hero-wipe.webp" data-lightbox-caption="Switchr workspace executing a GPU-accelerated Wipe transition live on Program">Enlarge</button>
-        </div>
-        <div class="shot-frame">
-          <img src="../../img/switchr-hero-wipe.webp" width="2400" height="1350" loading="lazy" alt="Switchr workspace executing a real-time Wipe transition on Program output" data-lightbox="../../img/switchr-hero-wipe.webp" data-lightbox-caption="Switchr workspace executing a GPU-accelerated Wipe transition live on Program">
-        </div>
-      </div>
-      <dl class="spec-rows">
-        <div><dt>8 Independent Overlay Channels (DSK 1–8)</dt><dd><strong>Simultaneous graphic layers:</strong> Run lower thirds, station logos, bugs, clocks, scoreboards, and tickers concurrently with per-channel transition timing.</dd></div>
-        <div><dt>Built-In Titles, Timers &amp; Tickers</dt><dd><strong>Live on-air edits:</strong> Update speaker names, countdown timers, and news tickers while on-air without interrupting Program video.</dd></div>
-        <div><dt>Live Data Sources</dt><dd><strong>Automated data binding:</strong> Connect graphic fields directly to CSV, Excel, Google Sheets, JSON, XML, and RSS feeds for live scores, schedules, or market data.</dd></div>
-        <div><dt>Cross-Platform GPU Pipeline</dt><dd><strong>Native hardware compositing:</strong> Direct3D 11 RGBA 16-bit + HLSL shaders on Windows, Metal/Skia GPU on macOS, and Vulkan/OpenGL on Linux.</dd></div>
-      </dl>
-      <p class="spec-guide"><span>Guides</span><a href="../../en/docs/getting-started/">Getting Started<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
-    </div>
-  </section>
-
-  <section class="sec" id="streaming" aria-labelledby="h-streaming">
-    <div class="wrap in">
-      <div class="sec-head">
-        <p class="sec-kicker mono">05 · ENCODING, MULTICORDER &amp; NDI®</p>
-        <h2 id="h-streaming">Multi-Destination Streaming, ISO Recording &amp; NDI®</h2>
-        <p class="sec-lead">Stream simultaneously to up to 5 RTMP/SRT targets, run dual Program recorders plus MultiCorder camera ISOs, and distribute up to 8 NDI® or Virtual Camera outputs.</p>
-      </div>
-      <div class="monitor-frame" data-rv>
-        <div class="monitor-bar">
-          <span class="monitor-dots"><span class="tally-dot is-pvw" aria-hidden="true"></span><span class="tally-dot is-pgm" aria-hidden="true"></span><span class="mono">SWITCHR · FULL PRODUCTION WORKSPACE</span></span>
-          <button class="btn btn-ghost btn-sm" type="button" data-lightbox="../../img/switchr-hero-ui.webp" data-lightbox-caption="Full Switchr production workspace showing Preview/Program monitors, Input Deck, Audio Mixer, and broadcast controls">Enlarge</button>
-        </div>
-        <div class="shot-frame">
-          <img src="../../img/switchr-hero-ui.webp" width="2400" height="1350" loading="lazy" alt="Full Switchr production workspace with PVW/PGM monitors, input deck, and audio mixer" data-lightbox="../../img/switchr-hero-ui.webp" data-lightbox-caption="Full Switchr production workspace showing Preview/Program monitors, Input Deck, Audio Mixer, and broadcast controls">
-        </div>
-      </div>
-      <dl class="spec-rows">
-        <div><dt>Multi-Destination Streaming (RTMP &amp; SRT)</dt><dd><strong>Up to 5 simultaneous targets:</strong> Stream to YouTube, Twitch, Facebook, Instagram, or custom RTMP/SRT servers with hardware H.264/HEVC encoding (NVENC, Quick Sync, AMD AMF, VideoToolbox, VA-API).</dd></div>
-        <div><dt>Dual Program Recorder &amp; MultiCorder</dt><dd><strong>Redundant capture &amp; ISO stems:</strong> Run two simultaneous Program recorders (MP4, MOV, MKV, MPEG-TS), MultiCorder ISO capture per camera, and standalone WAV audio recording.</dd></div>
-        <div><dt>Up to 8 NDI® &amp; Fullscreen Outputs</dt><dd><strong>Studio &amp; venue distribution:</strong> Route Program, Preview, operator MultiView, or Mix buses over NDI® and external fullscreen displays.</dd></div>
-        <div><dt>Switchr External Virtual Camera</dt><dd><strong>Direct conferencing output:</strong> Feed live switched video straight into Zoom, Microsoft Teams, Discord, or Google Meet as a system camera (Windows; macOS &amp; Linux planned).</dd></div>
-      </dl>
+    </section><section class="spec-sec" id="output" aria-labelledby="h-output">
+      <h2 id="h-output">Streaming, Recording &amp; Output</h2>
+      <dl class="spec-rows"><div><dt>Multi-Destination Streaming</dt><dd>Stream simultaneously to YouTube, Twitch, Facebook, Instagram, or custom RTMP/SRT servers with hardware H.264/HEVC encoding.</dd></div><div><dt>Recording &amp; MultiCorder</dt><dd>Dual Program recorders (MP4, MOV, MKV, MPEG-TS) plus MultiCorder ISO camera recording and standalone WAV audio capture.</dd></div><div><dt>NDI®, External &amp; Fullscreen</dt><dd>Up to 8 outputs across NDI®, fullscreen displays, MultiView operator screens, and Switchr External Virtual Camera.</dd></div></dl>
       <p class="spec-guide"><span>Guides</span><a href="../../en/docs/streaming-recording/">Streaming &amp; Recording<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="../../en/docs/ndi-virtual-camera/">NDI® &amp; Virtual Camera<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
-    </div>
-  </section>
-
-  <section class="sec sec-alt" id="call-tally" aria-labelledby="h-call-tally">
-    <div class="wrap in">
-      <div class="sec-head">
-        <p class="sec-kicker mono">06 · REMOTE GUESTS, TALLY &amp; AUTOMATION</p>
-        <h2 id="h-call-tally">Switchr Call, Web Controller, Tally &amp; API</h2>
-        <p class="sec-lead">Bring in remote guests via browser links, put tally lights in every camera operator's hands over Wi-Fi, and control the entire switcher from phones, MIDI, Stream Deck, or HTTP API.</p>
+    </section><section class="spec-sec" id="kontrol" aria-labelledby="h-kontrol">
+      <h2 id="h-kontrol">Control &amp; Tally</h2>
+      <dl class="spec-rows"><div><dt>Web Controller &amp; Tally</dt><dd>Built-in web server for phone/tablet switching and full-screen Program/Preview tally lights over Wi-Fi.</dd></div><div><dt>Shortcuts, MIDI &amp; API</dt><dd>Map keyboard keys, MIDI faders, Stream Deck, and HTTP API triggers to any switcher action.</dd></div></dl>
+      <p class="spec-guide"><span>Guides</span><a href="../../en/docs/tally-web-controller/">Tally &amp; Web Controller<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="../../en/docs/shortcuts/">Shortcuts &amp; API<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+    </section>
+    <section class="spec-sec" id="perbandingan" aria-labelledby="h-perbandingan">
+      <h2 id="h-perbandingan">Feature comparison</h2>
+      <p class="tbl-note">Side-by-side overview against OBS Studio and vMix.</p>
+      <div class="tbl-wrap">
+        <table class="compare">
+          <thead><tr><th scope="col">Capability</th><th scope="col" class="switchr">Switchr</th><th scope="col">OBS Studio</th><th scope="col">vMix</th></tr></thead>
+          <tbody><tr><th scope="row">Preview / Program + T-Bar</th><td data-switchr>Native</td><td>Studio Mode</td><td>Native</td></tr><tr><th scope="row">Overlays / DSK</th><td data-switchr>8 channels</td><td>Scene layers</td><td>4–8 channels</td></tr><tr><th scope="row">Audio Buses</th><td data-switchr>Master + A–G</td><td>6 tracks</td><td>Master + A–G</td></tr><tr><th scope="row">Multi-Destination Stream</th><td data-switchr>Built-in</td><td>Plugin</td><td>Built-in</td></tr><tr><th scope="row">NDI® Input &amp; Output</th><td data-switchr>Built-in</td><td>Plugin</td><td>Built-in</td></tr><tr><th scope="row">Remote Guests</th><td data-switchr>Switchr Call</td><td>External (VDO.Ninja)</td><td>vMix Call (Paid)</td></tr><tr><th scope="row">Web Controller &amp; Tally</th><td data-switchr>Built-in</td><td>WebSocket + 3rd party</td><td>Built-in</td></tr><tr><th scope="row">Instant Replay</th><td data-switchr>Built-in</td><td>Replay Buffer</td><td>4K / Pro Editions</td></tr><tr><th scope="row">Pricing</th><td data-switchr>Free, no watermark</td><td>Free (Open Source)</td><td>Paid tiers ($60–$1,200)</td></tr></tbody>
+        </table>
       </div>
-      <dl class="spec-rows">
-        <div><dt>Switchr Call (Remote Guests)</dt><dd><strong>Zero guest installs:</strong> Invite remote presenters over a browser link directly into your input deck, with automatic mix-minus audio return to eliminate echo.</dd></div>
-        <div><dt>Built-In Web Controller</dt><dd><strong>Phone &amp; tablet control:</strong> An integrated local HTTP/WebSocket server lets operators trigger cuts, overlays, and audio controls from any browser on the LAN.</dd></div>
-        <div><dt>Full-Screen Wi-Fi Tally Lights</dt><dd><strong>Clear camera operator cues:</strong> Open the Tally page on any smartphone for full-screen red (Program) and green (Preview) status lights over local Wi-Fi.</dd></div>
-        <div><dt>Shortcuts, MIDI, Stream Deck &amp; HTTP API</dt><dd><strong>Control-room automation:</strong> Bind keyboard shortcuts, MIDI faders, Stream Deck buttons, and external HTTP API calls to any Switchr switching, overlay, or recording action.</dd></div>
-      </dl>
-      <p class="spec-guide"><span>Guides</span><a href="../../en/docs/switchr-call/">Switchr Call<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="../../en/docs/tally-web-controller/">Tally &amp; Web Controller<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="../../en/docs/shortcuts/">Shortcuts &amp; API<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
-    </div>
-  </section>
-
-  <section class="sec dk" aria-labelledby="h-cta">
-    <div class="wrap in">
-      <div class="card">
-        <p class="sec-kicker mono">READY FOR AIR · WINDOWS · MACOS · LINUX</p>
-        <h2 id="h-cta">Download Switchr v0.01 Free — No Watermark</h2>
-        <p class="sub">Every production feature above is unlocked out of the box with no paid tiers and no account required. Compare Switchr against OBS Studio and vMix, or explore the full documentation.</p>
-        <div class="hero-cta" style="justify-content:flex-start;margin-top:8px">
-          <a class="btn btn-primary btn-lg" href="../../en/#unduh">Download Switchr Free</a>
-          <a class="btn btn-ghost btn-lg" href="../../en/comparison/">View Full Comparison</a>
-          <a class="btn btn-ghost btn-lg" href="../../en/docs/">Open Documentation</a>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
+  </div>
+</div>
 </main>
-
 <footer class="foot dk">
-  <div class="wrap in foot-in">
+  <div class="wrap foot-in">
     <div class="foot-brand">
-      <a class="logo brand" href="../../en/" aria-label="Switchr, home"><svg viewBox="0 0 256 256" aria-hidden="true"><rect x="16" y="16" width="106" height="72" rx="10" fill="#2EAD4B"/><rect x="134" y="16" width="106" height="72" rx="10" fill="#E84535"/><rect x="16" y="102" width="66" height="62" rx="10" fill="#1E73BE"/><rect x="95" y="102" width="66" height="62" rx="10" fill="#1E73BE"/><rect x="174" y="102" width="66" height="62" rx="10" fill="#1E73BE"/><rect x="16" y="178" width="66" height="62" rx="10" fill="#F59E0B"/><rect x="95" y="178" width="66" height="62" rx="10" fill="#1E73BE"/><rect x="174" y="178" width="66" height="62" rx="10" fill="#1E73BE"/></svg><span class="logo-t"><b>Switchr</b> <small>Live Production Switcher</small></span></a>
-      <p>Multi-camera live broadcast production switcher built with real control-room ergonomics.</p>
-      <p class="mono" style="margin-top:8px;font-size:12px">Windows · macOS · Linux · Free, No Watermark</p>
+      <a class="logo" href="../../en/" aria-label="Switchr, home"><svg viewBox="0 0 256 256" aria-hidden="true"><rect x="16" y="16" width="106" height="72" rx="10" fill="#2EAD4B"/><rect x="134" y="16" width="106" height="72" rx="10" fill="#E84535"/><rect x="16" y="102" width="66" height="62" rx="10" fill="#1E73BE"/><rect x="95" y="102" width="66" height="62" rx="10" fill="#1E73BE"/><rect x="174" y="102" width="66" height="62" rx="10" fill="#1E73BE"/><rect x="16" y="178" width="66" height="62" rx="10" fill="#F59E0B"/><rect x="95" y="178" width="66" height="62" rx="10" fill="#1E73BE"/><rect x="174" y="178" width="66" height="62" rx="10" fill="#1E73BE"/></svg><span class="logo-t"><b>Switchr</b> <small>Live Broadcast Production Switcher</small></span></a>
+      <p>Live broadcast production switcher for Windows, macOS, and Linux.</p>
     </div>
     <div class="foot-col"><h2>Product</h2><ul>
-      <li><a href="../../en/">Home</a></li>
       <li><a href="../../en/feature/">Features</a></li>
-      <li><a href="../../en/comparison/">Comparison</a></li>
       <li><a href="../../en/#unduh">Download</a></li>
-    </ul></div>
-    <div class="foot-col"><h2>Documentation</h2><ul>
-      <li><a href="../../en/docs/getting-started/">Getting Started</a></li>
-      <li><a href="../../en/docs/inputs/">Inputs</a></li>
-      <li><a href="../../en/docs/audio-mixer/">Audio Mixer</a></li>
-      <li><a href="../../en/docs/switchr-call/">Switchr Call</a></li>
-      <li><a href="../../en/docs/ndi-virtual-camera/">NDI® &amp; Virtual Cam</a></li>
+      <li><a href="../../en/comparison/">Windows, macOS &amp; Linux</a></li>
       <li><a href="../../en/docs/changelog/">Changelog</a></li>
     </ul></div>
-    <div class="foot-col"><h2>Support &amp; Language</h2><ul>
-      <li><a href="../../en/kontak/">Contact</a></li>
-      <li><a href="../../en/ketentuan/">Terms</a></li>
+    <div class="foot-col"><h2>Documentation</h2><ul>
+      <li><a href="../../en/docs/">All Guides</a></li>
+      <li><a href="../../en/docs/getting-started/">Getting Started</a></li>
+      <li><a href="../../en/docs/ndi-virtual-camera/">NDI® &amp; Virtual Camera</a></li>
+      <li><a href="../../en/kontak/">Contact &amp; Support</a></li>
+    </ul></div>
+    <div class="foot-col"><h2>Resources</h2><ul>
+      <li><a href="../../en/ketentuan/">Terms of Use</a></li>
+      <li><a href="../../en/docs/getting-started/#requirements">System Requirements</a></li>
       <li><a href="mailto:support@switchr.eu.org">support@switchr.eu.org</a></li>
-      <li><a href="../../feature/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
     </ul></div>
   </div>
-  <div class="wrap in foot-base">
+  <div class="wrap foot-base">
     <p class="foot-tm">NDI® is a registered trademark of Vizrt NDI AB. Learn more at <a href="https://ndi.video/" target="_blank" rel="noopener noreferrer">ndi.video</a>.</p>
     <span class="copy">© <span data-year>2026</span> Switchr</span>
   </div>
