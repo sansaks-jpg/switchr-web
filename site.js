@@ -7,36 +7,34 @@
   var FEED_BASE = 'https://raw.githubusercontent.com/sansaks-jpg/switchr-update/main/';
 
   var DIRECT_URLS = {
-    windows: 'https://github.com/sansaks-jpg/switchr-update/releases/download/v0.01/Switchr-Setup-win-x64.exe',
-    'windows-portable': 'https://github.com/sansaks-jpg/switchr-update/releases/download/v0.01/Switchr-Portable-win-x64.zip',
-    macos: 'https://github.com/sansaks-jpg/switchr-update/releases/download/v0.01/Switchr-macos-arm64.dmg',
-    linux: 'https://github.com/sansaks-jpg/switchr-update/releases/download/v0.01/Switchr-linux-x64.tar.gz'
+    windows: 'https://github.com/sansaks-jpg/switchr-update/releases/download/v0.02/Switchr-Setup-win-x64.exe',
+    'windows-portable': 'https://github.com/sansaks-jpg/switchr-update/releases/download/v0.02/Switchr-Portable-win-x64.zip',
+    macos: 'https://github.com/sansaks-jpg/switchr-update/releases/download/v0.02/Switchr-macos-arm64.dmg',
+    linux: 'https://github.com/sansaks-jpg/switchr-update/releases/download/v0.02/Switchr-linux-x64.tar.gz'
   };
 
   var FALLBACK = {
     windows: {
-      version: '0.01',
+      version: '0.02',
       url: DIRECT_URLS.windows,
       portable_url: DIRECT_URLS['windows-portable'],
       size_mb: null,
       min_windows: '10.0.19041',
       notes: [
-        'Rilis pertama Switchr untuk produksi siaran langsung multi-kamera.',
-        'Preview & Program bus dengan transisi Cut, Fade, Wipe, Slide, Stinger, dan T-Bar.',
-        'Audio Mixer multi-bus (Master, Bus A–G), EQ, compressor, dan dukungan plugin.',
-        'Streaming multi-tujuan (RTMP/SRT), rekaman lokal, MultiCorder, NDI®, dan Kamera Virtual.',
-        'Switchr Call untuk tamu jarak jauh, Web Controller ponsel, dan Tally Light.'
+        'Dukungan native vMix Virtual Set (UV-map 16-bit, shader D3D11, animasi kamera F/M/S/C) + 5 template bawaan.',
+        'Integrasi Zoom setara vMix: satu rapat multi-video, parser tautan undangan, anggaran resolusi 34-unit, grup Auto Mix-Minus, dan Zoom Manager.',
+        'Switchr Call bermigrasi ke native CEF dengan video zero-copy D3D11/OSR, audio PCM langsung, dan fallback WebView2 otomatis.',
+        'Perbaikan akurasi latensi render & telemetri (timer GPU sebelum Present/audio mix, ambang FPS-aware, CPU pohon proses, GPU LUID, dan throughput NIC).'
       ],
       notes_en: [
-        'First release of Switchr for multi-camera live broadcast production.',
-        'Preview & Program buses with Cut, Fade, Wipe, Slide, Stinger, and T-Bar transitions.',
-        'Multi-bus Audio Mixer (Master, Bus A–G), EQ, compressor, and plugin support.',
-        'Multi-destination streaming (RTMP/SRT), local recording, MultiCorder, NDI®, and Virtual Camera.',
-        'Switchr Call for remote guests, mobile Web Controller, and Tally Light.'
+        'Native vMix Virtual Set support (16-bit UV-map, D3D11 shader, smooth F/M/S/C camera zoom/pan) + 5 built-in templates.',
+        'vMix-parity Zoom integration: single-meeting multi-video, invite link parser, 34-unit resolution budget, group Auto Mix-Minus, and Zoom Manager.',
+        'Switchr Call migrated to native CEF with zero-copy D3D11/OSR video, direct PCM audio capture, and automatic WebView2 fallback.',
+        'Render latency & telemetry fixes (GPU timer before Present/audio mix, FPS-aware frame budgets, process-tree CPU, LUID GPU counters, and NIC throughput).'
       ]
     },
     'windows-portable': {
-      version: '0.01',
+      version: '0.02',
       url: DIRECT_URLS['windows-portable'],
       size_mb: null,
       min_windows: '10.0.19041',
@@ -44,34 +42,34 @@
       notes_en: []
     },
     macos: {
-      version: '0.01',
+      version: '0.02',
       url: DIRECT_URLS.macos,
       size_mb: null,
       min_macos: '14',
       notes: [
-        'Rilis pertama Switchr untuk macOS (Apple Silicon) dengan akselerasi GPU.',
-        'Komposisi GPU dengan Preview/Program bus, 8 kanal overlay, dan MultiView.',
-        'Audio Mixer lengkap, streaming RTMP/SRT, rekaman, NDI®, dan Web Controller.'
+        'Dukungan native vMix Virtual Set dengan software renderer lintas platform, UI Avalonia, dan 5 template bawaan.',
+        'Integrasi Zoom multi-video dengan Zoom Manager, anggaran resolusi 34-unit, dan grup Auto Mix-Minus.',
+        'Perbaikan akurasi latensi render, ambang batas frame-budget berbasis FPS, dan telemetri sistem.'
       ],
       notes_en: [
-        'First release of Switchr for macOS (Apple Silicon) with GPU acceleration.',
-        'GPU-accelerated compositing with Preview/Program buses, 8 overlay channels, and MultiView.',
-        'Full Audio Mixer, RTMP/SRT streaming, recording, NDI®, and Web Controller.'
+        'Native vMix Virtual Set support with cross-platform software renderer, Avalonia UI, and 5 built-in templates.',
+        'Multi-video Zoom integration with Zoom Manager, 34-unit resolution budget, and group Auto Mix-Minus.',
+        'Improved render latency accuracy, FPS-aware frame-budget thresholds, and system telemetry.'
       ]
     },
     linux: {
-      version: '0.01',
+      version: '0.02',
       url: DIRECT_URLS.linux,
       size_mb: null,
       notes: [
-        'Rilis pertama Switchr untuk Linux x64 (arsip .tar.gz) dengan akselerasi Vulkan/OpenGL.',
-        'Preview & Program bus dengan transisi Cut, Fade, Wipe, Stinger, dan T-Bar.',
-        'Audio Mixer 48 kHz Stereo (PipeWire / PulseAudio), streaming RTMP/SRT, dan rekaman lokal.'
+        'Dukungan native vMix Virtual Set dengan software renderer lintas platform, UI Avalonia, dan 5 template bawaan.',
+        'Integrasi Zoom multi-video dengan Zoom Manager, anggaran resolusi 34-unit, dan grup Auto Mix-Minus.',
+        'Perbaikan akurasi latensi render, ambang batas frame-budget berbasis FPS, dan telemetri sistem.'
       ],
       notes_en: [
-        'First release of Switchr for Linux x64 (.tar.gz archive) with Vulkan/OpenGL acceleration.',
-        'Preview & Program buses with Cut, Fade, Wipe, Stinger, and T-Bar transitions.',
-        '48 kHz Stereo Audio Mixer (PipeWire / PulseAudio), RTMP/SRT streaming, and local recording.'
+        'Native vMix Virtual Set support with cross-platform software renderer, Avalonia UI, and 5 built-in templates.',
+        'Multi-video Zoom integration with Zoom Manager, 34-unit resolution budget, and group Auto Mix-Minus.',
+        'Improved render latency accuracy, FPS-aware frame-budget thresholds, and system telemetry.'
       ]
     }
   };

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Changelog · Dokumentasi Switchr</title>
-<meta name="description" content="Catatan rilis pertama Switchr v0.01 dan riwayat pembaruan.">
+<meta name="description" content="Catatan rilis resmi Switchr v0.02 dan riwayat pembaruan.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://switchr.pages.dev/docs/changelog/">
 <link rel="alternate" hreflang="id" href="https://switchr.pages.dev/docs/changelog/">
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="Switchr">
 <meta property="og:locale" content="id_ID">
 <meta property="og:title" content="Changelog · Dokumentasi Switchr">
-<meta property="og:description" content="Catatan rilis pertama Switchr v0.01 dan riwayat pembaruan.">
+<meta property="og:description" content="Catatan rilis resmi Switchr v0.02 dan riwayat pembaruan.">
 <meta property="og:url" content="https://switchr.pages.dev/docs/changelog/">
 <meta property="og:image" content="https://switchr-b5u.pages.dev/img/switchr-hero-ui.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -58,6 +58,15 @@
 <h1>Changelog</h1>
 <p class="lead">Catatan rilis resmi Switchr, diurutkan dari versi terbaru.</p>
 
+<h2 id="v0-02">v0.02 — Virtual Set, Zoom &amp; Switchr Call CEF</h2>
+<p><em>14 Desember 2026</em></p>
+<ul>
+  <li><strong class="k-new">Baru</strong><span>Dukungan native <strong>vMix Virtual Set</strong> (<code>config.xml</code>, UV-map PNG RGBA 16-bit, shader Direct3D 11 + software renderer lintas platform, animasi zoom/pan kamera virtual halus F/M/S/C, serta antarmuka di WPF &amp; Avalonia) lengkap dengan 5 template bawaan: <strong>News Studio</strong>, <strong>Talk Show Lounge</strong>, <strong>Sports/Esports Arena</strong>, <strong>Weather Presentation Stage</strong>, dan <strong>Corporate Auditorium</strong>.</span></li>
+  <li><strong class="k-new">Baru</strong><span>Integrasi <strong>Zoom</strong> setara vMix dengan arsitektur satu rapat multi-video (<code>InputKind.Zoom</code>), parser tautan undangan, deteksi transport CEF OSR / NDI® / ZoomISO / Native SDK, penyesuaian resolusi otomatis berbasis anggaran 34-unit, grup Auto Mix-Minus, dan jendela <strong>Zoom Manager</strong>.</span></li>
+  <li><strong class="k-up">Peningkatan</strong><span><strong>Switchr Call</strong> bermigrasi ke native CEF dengan jembatan IPC JS&lt;-&gt;C# (<code>switchrcef</code>), video zero-copy D3D11/OSR, tangkapan audio PCM langsung, fallback codec H.264 ke VP9, serta fallback otomatis ke WebView2.</span></li>
+  <li><strong class="k-fix">Perbaikan</strong><span>Akurasi latensi render dan telemetri sistem: pemindahan timer GPU sebelum <code>Present</code> dan mixing audio untuk menghilangkan pembacaan kuning palsu ~33,2 ms, ambang batas frame-budget adaptif berbasis FPS, pengukuran CPU per pohon proses, penghitung GPU terfilter LUID, serta pemantauan throughput jaringan NIC aktif dan aliran stream/SRT/Call.</span></li>
+</ul>
+
 <h2 id="v0-01">v0.01 — Rilis Pertama</h2>
 <p><em>13 Desember 2026</em></p>
 <ul>
@@ -72,7 +81,7 @@
     </article>
     <nav class="doc-pager" aria-label="Halaman lain"><a class="prev" href="../../docs/shortcuts/"><small>Sebelumnya</small>Shortcut, MIDI &amp; API</a><span></span></nav>
   </main>
-  <nav class="doc-toc" aria-label="Di halaman ini"><p>Di halaman ini</p><ul><li><a href="#v0-01">v0.01 — Rilis Pertama</a></li></ul></nav>
+  <nav class="doc-toc" aria-label="Di halaman ini"><p>Di halaman ini</p><ul><li><a href="#v0-02">v0.02 — Virtual Set, Zoom &amp; Switchr Call CEF</a></li><li><a href="#v0-01">v0.01 — Rilis Pertama</a></li></ul></nav>
 </div>
 <footer class="foot dk">
   <div class="wrap foot-in">

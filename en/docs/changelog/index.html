@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Changelog · Switchr Docs</title>
-<meta name="description" content="Switchr v0.01 release notes and changelog.">
+<meta name="description" content="Switchr v0.02 release notes and changelog.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://switchr.pages.dev/en/docs/changelog/">
 <link rel="alternate" hreflang="id" href="https://switchr.pages.dev/docs/changelog/">
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="Switchr">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Changelog · Switchr Docs">
-<meta property="og:description" content="Switchr v0.01 release notes and changelog.">
+<meta property="og:description" content="Switchr v0.02 release notes and changelog.">
 <meta property="og:url" content="https://switchr.pages.dev/en/docs/changelog/">
 <meta property="og:image" content="https://switchr-b5u.pages.dev/img/switchr-hero-ui.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -58,6 +58,15 @@
 <h1>Changelog</h1>
 <p class="lead">Release history for Switchr, newest first.</p>
 
+<h2 id="v0-02">v0.02 — Virtual Set, Zoom &amp; Switchr Call CEF</h2>
+<p><em>December 14, 2026</em></p>
+<ul>
+  <li><strong class="k-new">New</strong><span>Native <strong>vMix Virtual Set</strong> support (<code>config.xml</code>, 16-bit RGBA PNG UV-map, Direct3D 11 shader + cross-platform software renderer, smooth F/M/S/C virtual camera zoom/pan, and WPF &amp; Avalonia UI) with 5 built-in templates: <strong>News Studio</strong>, <strong>Talk Show Lounge</strong>, <strong>Sports/Esports Arena</strong>, <strong>Weather Presentation Stage</strong>, and <strong>Corporate Auditorium</strong>.</span></li>
+  <li><strong class="k-new">New</strong><span>vMix-parity <strong>Zoom</strong> integration featuring single-meeting multi-video architecture (<code>InputKind.Zoom</code>), invite link parser, CEF OSR / NDI® / ZoomISO / Native SDK probe transports, 34-unit resolution budget step-down, group Auto Mix-Minus, and the <strong>Zoom Manager</strong> window.</span></li>
+  <li><strong class="k-up">Improved</strong><span><strong>Switchr Call</strong> migrated to native CEF with <code>switchrcef</code> JS&lt;-&gt;C# IPC bridge, zero-copy D3D11/OSR video, direct PCM audio capture, H.264 to VP9 fallback, and automatic WebView2 fallback.</span></li>
+  <li><strong class="k-fix">Fixed</strong><span>Render latency and telemetry accuracy: moved GPU timer before <code>Present</code> and audio mix to eliminate false ~33.2 ms yellow readings, added FPS-aware frame-budget thresholds, process-tree CPU metering, LUID-filtered GPU counters, and active NIC + stream/SRT/Call network throughput monitoring.</span></li>
+</ul>
+
 <h2 id="v0-01">v0.01 — First Release</h2>
 <p><em>December 13, 2026</em></p>
 <ul>
@@ -72,7 +81,7 @@
     </article>
     <nav class="doc-pager" aria-label="Other pages"><a class="prev" href="../../../en/docs/shortcuts/"><small>Previous</small>Shortcuts, MIDI &amp; API</a><span></span></nav>
   </main>
-  <nav class="doc-toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#v0-01">v0.01 — First Release</a></li></ul></nav>
+  <nav class="doc-toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#v0-02">v0.02 — Virtual Set, Zoom &amp; Switchr Call CEF</a></li><li><a href="#v0-01">v0.01 — First Release</a></li></ul></nav>
 </div>
 <footer class="foot dk">
   <div class="wrap foot-in">
