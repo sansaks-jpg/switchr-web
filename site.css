@@ -23,19 +23,19 @@
   --accent: #1E73BE;
   --accent-hover: #2884D6;
   --accent-pressed: #165A96;
-  --accent-tint: rgba(30, 115, 190, 0.036);
+  --accent-tint: rgba(30, 115, 190, 0.16);
   --pvw: #2EAD4B;
   --pvw-hover: #38C959;
   --pvw-pressed: #228539;
-  --pvw-tint: rgba(46, 173, 75, 0.036);
+  --pvw-tint: rgba(46, 173, 75, 0.16);
   --pgm: #E84535;
   --pgm-hover: #F55747;
   --pgm-pressed: #C43224;
-  --pgm-tint: rgba(232, 69, 53, 0.038);
+  --pgm-tint: rgba(232, 69, 53, 0.18);
   --ovl: #F59E0B;
   --ovl-hover: #FBBF24;
   --ovl-pressed: #D97706;
-  --ovl-tint: rgba(245, 158, 11, 0.036);
+  --ovl-tint: rgba(245, 158, 11, 0.16);
 
   /* Compatibility aliases */
   --bg-2: var(--surface);
@@ -82,19 +82,19 @@
   --accent: #1E73BE;
   --accent-hover: #2884D6;
   --accent-pressed: #165A96;
-  --accent-tint: rgba(30, 115, 190, 0.032);
+  --accent-tint: rgba(30, 115, 190, 0.12);
   --pvw: #228539;
   --pvw-hover: #2EAD4B;
   --pvw-pressed: #1B6B2E;
-  --pvw-tint: rgba(46, 173, 75, 0.032);
+  --pvw-tint: rgba(46, 173, 75, 0.12);
   --pgm: #C43224;
   --pgm-hover: #E84535;
   --pgm-pressed: #9F261A;
-  --pgm-tint: rgba(232, 69, 53, 0.032);
+  --pgm-tint: rgba(232, 69, 53, 0.12);
   --ovl: #D97706;
   --ovl-hover: #F59E0B;
   --ovl-pressed: #B45309;
-  --ovl-tint: rgba(245, 158, 11, 0.034);
+  --ovl-tint: rgba(245, 158, 11, 0.14);
 
   --bg-2: var(--card);
   --card-2: var(--card);

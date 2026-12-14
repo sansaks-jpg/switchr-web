@@ -19,7 +19,7 @@
       url: DIRECT_URLS.windows,
       portable_url: DIRECT_URLS['windows-portable'],
       size_mb: null,
-      min_windows: '10.0.039041',
+      min_windows: '10.0.19041',
       notes: [
         'Dukungan native vMix Virtual Set (UV-map 16-bit, shader D3D11, animasi kamera F/M/S/C) + 5 template bawaan.',
         'Integrasi Zoom setara vMix: satu rapat multi-video, parser tautan undangan, anggaran resolusi 34-unit, grup Auto Mix-Minus, dan Zoom Manager.',
@@ -37,7 +37,7 @@
       version: '0.03',
       url: DIRECT_URLS['windows-portable'],
       size_mb: null,
-      min_windows: '10.0.039041',
+      min_windows: '10.0.19041',
       notes: [],
       notes_en: []
     },
@@ -125,7 +125,7 @@
   }
 
   function windowsReq(min) {
-    var build = Number(String(min || '10.0.039041').split('.')[2] || 19041);
+    var build = Number(String(min || '10.0.19041').split('.')[2] || 19041);
     if (build >= 22000) return T('Windows 11 atau lebih baru, 64-bit', 'Windows 11 or later, 64-bit');
     if (build === 19041) return T('Windows 10 (2004+) / 11, 64-bit', 'Windows 10 (2004+) / 11, 64-bit');
     return T('Windows 10 build ' + build + '+, 64-bit', 'Windows 10 build ' + build + '+, 64-bit');
