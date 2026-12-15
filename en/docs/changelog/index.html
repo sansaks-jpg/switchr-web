@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Changelog · Switchr Docs</title>
-<meta name="description" content="Switchr v0.03 release notes and changelog.">
+<meta name="description" content="Switchr v0.04 release notes and changelog.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://switchr.pages.dev/en/docs/changelog/">
 <link rel="alternate" hreflang="id" href="https://switchr.pages.dev/docs/changelog/">
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="Switchr">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Changelog · Switchr Docs">
-<meta property="og:description" content="Switchr v0.03 release notes and changelog.">
+<meta property="og:description" content="Switchr v0.04 release notes and changelog.">
 <meta property="og:url" content="https://switchr.pages.dev/en/docs/changelog/">
 <meta property="og:image" content="https://switchr-b5u.pages.dev/img/switchr-hero-ui.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -58,6 +58,15 @@
 <h1>Changelog</h1>
 <p class="lead">Release history for Switchr, newest first.</p>
 
+<h2 id="v0-04">v0.04 — Browserless Native Auto-Updater, Pro-Broadcast Overhaul &amp; Security Audit</h2>
+<p><em>December 15, 2026</em></p>
+<ul>
+  <li><strong class="k-new">New</strong><span><strong>Browserless Native Auto-Updater (Installer &amp; Portable ZIP)</strong> featuring HTTP <code>Range</code> resumable downloads, 4× automatic retry backoff, 30s stall timeout, <strong>Install on Exit</strong> deferred mode, full <strong>On-Air Guard</strong> (Record, MultiCorder, Stream, External, NDI, SRT, Fullscreen), and OBS-style NTFS hot-rename for locked DLLs.</span></li>
+  <li><strong class="k-new">New</strong><span><strong>Virtual Set Layers in Position Tab &amp; Interactive PositionEditor</strong> with live preview canvas bounding boxes, <code>Alt</code>+edge crop drag, Snap to Grid, and per-layer transform controls.</span></li>
+  <li><strong class="k-up">Improved</strong><span><strong>Pro-Broadcast Architecture Overhaul</strong>: expanded SIMD acceleration in AudioMixer/DSP, optimized D3D11 upload/readback pipeline, 16-slot NVENC texture cache + 64-slot bitstream ring, and modular refactoring of 5 UI God Files into 63 partial classes.</span></li>
+  <li><strong class="k-fix">Fixed</strong><span><strong>Comprehensive Security &amp; Stability Audit</strong>: NVENC SDK 12.0/12.2 ABI &amp; B-frame DTS alignment, Inno Setup <code>runasoriginaluser</code> silent relaunch &amp; explicit CEF shutdown, XLSX/XML OOM parser guards, DirectShow/AJA/VST3/ScreenSource teardown fixes, and <code>Tmds.DBus.Protocol</code> 0.21.3 CVE remediation.</span></li>
+</ul>
+
 <h2 id="v0-03">v0.03 — Audio Matrix, GPU Thumbnail Atlas &amp; Virtual Camera</h2>
 <p><em>December 14, 2026</em></p>
 <ul>
@@ -90,7 +99,7 @@
     </article>
     <nav class="doc-pager" aria-label="Other pages"><a class="prev" href="../../../en/docs/shortcuts/"><small>Previous</small>Shortcuts, MIDI &amp; API</a><span></span></nav>
   </main>
-  <nav class="doc-toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#v0-03">v0.03 — Audio Matrix, GPU Thumbnail Atlas &amp; Virtual Camera</a></li><li><a href="#v0-02">v0.02 — Virtual Set, Zoom &amp; Switchr Call CEF</a></li><li><a href="#v0-01">v0.01 — First Release</a></li></ul></nav>
+  <nav class="doc-toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#v0-04">v0.04 — Browserless Native Auto-Updater, Pro-Broadcast &amp; Security Audit</a></li><li><a href="#v0-03">v0.03 — Audio Matrix, GPU Thumbnail Atlas &amp; Virtual Camera</a></li><li><a href="#v0-02">v0.02 — Virtual Set, Zoom &amp; Switchr Call CEF</a></li><li><a href="#v0-01">v0.01 — First Release</a></li></ul></nav>
 </div>
 <footer class="foot dk">
   <div class="wrap foot-in">

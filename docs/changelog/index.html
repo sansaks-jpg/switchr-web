@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Changelog · Dokumentasi Switchr</title>
-<meta name="description" content="Catatan rilis resmi Switchr v0.03 dan riwayat pembaruan.">
+<meta name="description" content="Catatan rilis resmi Switchr v0.04 dan riwayat pembaruan.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://switchr.pages.dev/docs/changelog/">
 <link rel="alternate" hreflang="id" href="https://switchr.pages.dev/docs/changelog/">
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="Switchr">
 <meta property="og:locale" content="id_ID">
 <meta property="og:title" content="Changelog · Dokumentasi Switchr">
-<meta property="og:description" content="Catatan rilis resmi Switchr v0.03 dan riwayat pembaruan.">
+<meta property="og:description" content="Catatan rilis resmi Switchr v0.04 dan riwayat pembaruan.">
 <meta property="og:url" content="https://switchr.pages.dev/docs/changelog/">
 <meta property="og:image" content="https://switchr-b5u.pages.dev/img/switchr-hero-ui.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -58,6 +58,15 @@
 <h1>Changelog</h1>
 <p class="lead">Catatan rilis resmi Switchr, diurutkan dari versi terbaru.</p>
 
+<h2 id="v0-04">v0.04 — Native Auto-Updater Tanpa Browser, Perombakan Pro-Broadcast &amp; Audit Keamanan</h2>
+<p><em>15 Desember 2026</em></p>
+<ul>
+  <li><strong class="k-new">Baru</strong><span><strong>Native Auto-Updater Tanpa Browser (Installer &amp; Portable ZIP)</strong> dengan unduhan resumable HTTP <code>Range</code>, 4× retry otomatis, stall timeout 30 detik, opsi <strong>Pasang Saat Tutup (Install on Exit)</strong>, <strong>On-Air Guard</strong> lengkap (Record, MultiCorder, Stream, External, NDI, SRT, Fullscreen), serta NTFS hot-rename ala OBS untuk DLL terkunci.</span></li>
+  <li><strong class="k-new">Baru</strong><span><strong>Virtual Set Layer di Tab Position &amp; PositionEditor Interaktif</strong> dengan bounding box preview canvas, drag/crop <code>Alt</code>+sisi, Snap to Grid, dan kontrol transformasi penuh per layer.</span></li>
+  <li><strong class="k-up">Peningkatan</strong><span><strong>Perombakan Arsitektur Pro-Broadcast</strong>: akselerasi SIMD pada AudioMixer/DSP, optimasi pipeline upload/readback D3D11, cache 16-slot tekstur NVENC + ring bitstream 64-slot, serta pemecahan modular UI menjadi 63 partial class.</span></li>
+  <li><strong class="k-fix">Perbaikan</strong><span><strong>Audit Stabilitas &amp; Keamanan Menyeluruh</strong>: penyelarasan ABI NVENC SDK 12.0/12.2 &amp; DTS B-frame, perbaikan <code>runasoriginaluser</code> pada silent relaunch Inno Setup dan shutdown CEF eksplisit, proteksi OOM parser XLSX/XML, perbaikan teardown DirectShow/AJA/VST3/ScreenSource, serta mitigasi CVE <code>Tmds.DBus.Protocol</code> 0.21.3.</span></li>
+</ul>
+
 <h2 id="v0-03">v0.03 — Audio Matrix, GPU Thumbnail Atlas &amp; Virtual Camera</h2>
 <p><em>14 Desember 2026</em></p>
 <ul>
@@ -90,7 +99,7 @@
     </article>
     <nav class="doc-pager" aria-label="Halaman lain"><a class="prev" href="../../docs/shortcuts/"><small>Sebelumnya</small>Shortcut, MIDI &amp; API</a><span></span></nav>
   </main>
-  <nav class="doc-toc" aria-label="Di halaman ini"><p>Di halaman ini</p><ul><li><a href="#v0-03">v0.03 — Audio Matrix, GPU Thumbnail Atlas &amp; Virtual Camera</a></li><li><a href="#v0-02">v0.02 — Virtual Set, Zoom &amp; Switchr Call CEF</a></li><li><a href="#v0-01">v0.01 — Rilis Pertama</a></li></ul></nav>
+  <nav class="doc-toc" aria-label="Di halaman ini"><p>Di halaman ini</p><ul><li><a href="#v0-04">v0.04 — Native Auto-Updater, Pro-Broadcast &amp; Audit Keamanan</a></li><li><a href="#v0-03">v0.03 — Audio Matrix, GPU Thumbnail Atlas &amp; Virtual Camera</a></li><li><a href="#v0-02">v0.02 — Virtual Set, Zoom &amp; Switchr Call CEF</a></li><li><a href="#v0-01">v0.01 — Rilis Pertama</a></li></ul></nav>
 </div>
 <footer class="foot dk">
   <div class="wrap foot-in">
