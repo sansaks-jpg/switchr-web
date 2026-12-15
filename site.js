@@ -21,16 +21,16 @@
       size_mb: null,
       min_windows: '10.0.19041',
       notes: [
-        'Dukungan native vMix Virtual Set (UV-map 16-bit, shader D3D11, animasi kamera F/M/S/C) + 5 template bawaan.',
-        'Integrasi Zoom setara vMix: satu rapat multi-video, parser tautan undangan, anggaran resolusi 34-unit, grup Auto Mix-Minus, dan Zoom Manager.',
-        'Switchr Call bermigrasi ke native CEF dengan video zero-copy D3D11/OSR, audio PCM langsung, dan fallback WebView2 otomatis.',
-        'Perbaikan akurasi latensi render & telemetri (timer GPU sebelum Present/audio mix, ambang FPS-aware, CPU pohon proses, GPU LUID, dan throughput NIC).'
+        'Native Auto-Updater tanpa browser (Installer & Portable ZIP) dengan unduhan resumable HTTP Range, 4x retry otomatis, Install on Exit, On-Air Guard lengkap, dan NTFS hot-rename.',
+        'Virtual Set Layer di tab Position & PositionEditor interaktif dengan bounding box preview canvas, drag/crop Alt+sisi, Snap to Grid, dan kontrol transformasi per layer.',
+        'Perombakan arsitektur Pro-Broadcast: akselerasi SIMD pada AudioMixer/DSP, optimasi pipeline D3D11, cache 16-slot tekstur NVENC + ring bitstream 64-slot, dan refaktor modular UI menjadi 63 partial class.',
+        'Audit stabilitas & keamanan menyeluruh: penyelarasan ABI NVENC SDK 12.0/12.2 & DTS B-frame, perbaikan silent relaunch Inno Setup & shutdown CEF eksplisit, proteksi OOM XLSX/XML, serta mitigasi CVE Tmds.DBus.Protocol 0.21.3.'
       ],
       notes_en: [
-        'Native vMix Virtual Set support (16-bit UV-map, D3D11 shader, smooth F/M/S/C camera zoom/pan) + 5 built-in templates.',
-        'vMix-parity Zoom integration: single-meeting multi-video, invite link parser, 34-unit resolution budget, group Auto Mix-Minus, and Zoom Manager.',
-        'Switchr Call migrated to native CEF with zero-copy D3D11/OSR video, direct PCM audio capture, and automatic WebView2 fallback.',
-        'Render latency & telemetry fixes (GPU timer before Present/audio mix, FPS-aware frame budgets, process-tree CPU, LUID GPU counters, and NIC throughput).'
+        'Browserless Native Auto-Updater (Installer & Portable ZIP) with HTTP Range resumable downloads, 4x automatic retry backoff, Install on Exit, full On-Air Guard, and NTFS hot-rename.',
+        'Virtual Set Layers in Position tab & interactive PositionEditor with live preview canvas bounding boxes, Alt+edge crop drag, Snap to Grid, and per-layer transform controls.',
+        'Pro-Broadcast architecture overhaul: expanded SIMD acceleration in AudioMixer/DSP, optimized D3D11 pipeline, 16-slot NVENC texture cache + 64-slot bitstream ring, and modular UI refactoring into 63 partial classes.',
+        'Comprehensive security & stability audit: NVENC SDK 12.0/12.2 ABI & B-frame DTS alignment, Inno Setup silent relaunch & explicit CEF shutdown fixes, XLSX/XML OOM guards, and Tmds.DBus.Protocol 0.21.3 CVE remediation.'
       ]
     },
     'windows-portable': {
@@ -47,14 +47,16 @@
       size_mb: null,
       min_macos: '14',
       notes: [
-        'Dukungan native vMix Virtual Set dengan software renderer lintas platform, UI Avalonia, dan 5 template bawaan.',
-        'Integrasi Zoom multi-video dengan Zoom Manager, anggaran resolusi 34-unit, dan grup Auto Mix-Minus.',
-        'Perbaikan akurasi latensi render, ambang batas frame-budget berbasis FPS, dan telemetri sistem.'
+        'Native Auto-Updater tanpa browser dengan unduhan resumable, retry otomatis, dan On-Air Guard lengkap.',
+        'Virtual Set Layer di tab Position & PositionEditor interaktif dengan bounding box preview, crop Alt+sisi, dan Snap to Grid.',
+        'Perombakan arsitektur Pro-Broadcast: akselerasi SIMD pada AudioMixer/DSP serta refaktor modular lintas platform.',
+        'Audit stabilitas & keamanan menyeluruh: proteksi OOM parser XLSX/XML, perbaikan teardown sumber media, dan mitigasi CVE Tmds.DBus.Protocol 0.21.3.'
       ],
       notes_en: [
-        'Native vMix Virtual Set support with cross-platform software renderer, Avalonia UI, and 5 built-in templates.',
-        'Multi-video Zoom integration with Zoom Manager, 34-unit resolution budget, and group Auto Mix-Minus.',
-        'Improved render latency accuracy, FPS-aware frame-budget thresholds, and system telemetry.'
+        'Browserless Native Auto-Updater with resumable downloads, automatic retries, and full On-Air Guard.',
+        'Virtual Set Layers in Position tab & interactive PositionEditor with preview bounding boxes, Alt+edge crop drag, and Snap to Grid.',
+        'Pro-Broadcast architecture overhaul: expanded SIMD acceleration in AudioMixer/DSP and cross-platform modular refactoring.',
+        'Comprehensive security & stability audit: XLSX/XML OOM parser guards, media source teardown fixes, and Tmds.DBus.Protocol 0.21.3 CVE remediation.'
       ]
     },
     linux: {
@@ -62,14 +64,16 @@
       url: DIRECT_URLS.linux,
       size_mb: null,
       notes: [
-        'Dukungan native vMix Virtual Set dengan software renderer lintas platform, UI Avalonia, dan 5 template bawaan.',
-        'Integrasi Zoom multi-video dengan Zoom Manager, anggaran resolusi 34-unit, dan grup Auto Mix-Minus.',
-        'Perbaikan akurasi latensi render, ambang batas frame-budget berbasis FPS, dan telemetri sistem.'
+        'Native Auto-Updater tanpa browser dengan unduhan resumable, retry otomatis, dan On-Air Guard lengkap.',
+        'Virtual Set Layer di tab Position & PositionEditor interaktif dengan bounding box preview, crop Alt+sisi, dan Snap to Grid.',
+        'Perombakan arsitektur Pro-Broadcast: akselerasi SIMD pada AudioMixer/DSP serta refaktor modular lintas platform.',
+        'Audit stabilitas & keamanan menyeluruh: proteksi OOM parser XLSX/XML, perbaikan teardown sumber media, dan mitigasi CVE Tmds.DBus.Protocol 0.21.3.'
       ],
       notes_en: [
-        'Native vMix Virtual Set support with cross-platform software renderer, Avalonia UI, and 5 built-in templates.',
-        'Multi-video Zoom integration with Zoom Manager, 34-unit resolution budget, and group Auto Mix-Minus.',
-        'Improved render latency accuracy, FPS-aware frame-budget thresholds, and system telemetry.'
+        'Browserless Native Auto-Updater with resumable downloads, automatic retries, and full On-Air Guard.',
+        'Virtual Set Layers in Position tab & interactive PositionEditor with preview bounding boxes, Alt+edge crop drag, and Snap to Grid.',
+        'Pro-Broadcast architecture overhaul: expanded SIMD acceleration in AudioMixer/DSP and cross-platform modular refactoring.',
+        'Comprehensive security & stability audit: XLSX/XML OOM parser guards, media source teardown fixes, and Tmds.DBus.Protocol 0.21.3 CVE remediation.'
       ]
     }
   };
@@ -208,14 +212,26 @@
 
     fetchFeed(feedUrl).then(function (rel) {
       if (rel && rel.version) {
-        var feedCandidateUrl = kind === 'windows-portable' ? rel.portable_url : rel.url;
+        var plat = (!isWin && rel.platforms && rel.platforms[kind]) || null;
+        var feedCandidateUrl;
+        var sizeMb;
+        if (kind === 'windows-portable') {
+          feedCandidateUrl = rel.portable_url;
+          sizeMb = rel.portable_size_mb || null;
+        } else if (kind === 'windows') {
+          feedCandidateUrl = rel.url;
+          sizeMb = rel.size_mb || null;
+        } else {
+          feedCandidateUrl = plat ? plat.url : (rel.platforms ? null : rel.url);
+          sizeMb = plat ? (plat.size_mb || null) : (rel.platforms ? null : (rel.size_mb || null));
+        }
         var merged = {
           version: rel.version,
           url: safeBinaryUrl(feedCandidateUrl, kind),
           portable_url: safeBinaryUrl(rel.portable_url, 'windows-portable'),
-          size_mb: rel.size_mb || null,
+          size_mb: sizeMb,
           min_windows: rel.min_windows || fallback.min_windows,
-          min_macos: rel.min_macos || fallback.min_macos,
+          min_macos: (plat && plat.min_os) || rel.min_macos || fallback.min_macos,
           notes: (Array.isArray(rel.notes) && rel.notes.length) ? rel.notes : fallback.notes,
           notes_en: (Array.isArray(rel.notes_en) && rel.notes_en.length) ? rel.notes_en : fallback.notes_en
         };
@@ -262,19 +278,27 @@
       var feedUrl = FEED_BASE + (os === 'windows' ? 'release-windows.json' : 'release.json');
       fetchFeed(feedUrl).then(function (rel) {
         if (rel && rel.version) {
+          var plat = (os !== 'windows' && rel.platforms && rel.platforms[os]) || null;
+          var candidateUrl = os === 'windows'
+            ? rel.url
+            : (plat ? plat.url : (rel.platforms ? null : rel.url));
+          var sizeMb = os === 'windows'
+            ? (rel.size_mb || null)
+            : (plat ? (plat.size_mb || null) : (rel.platforms ? null : (rel.size_mb || null)));
           applyHero({
             version: rel.version,
-            url: safeBinaryUrl(rel.url, os),
-            size_mb: rel.size_mb || null,
+            url: safeBinaryUrl(candidateUrl, os),
+            size_mb: sizeMb,
             min_windows: rel.min_windows || fallback.min_windows,
-            min_macos: rel.min_macos || fallback.min_macos
+            min_macos: (plat && plat.min_os) || rel.min_macos || fallback.min_macos
           });
         }
       });
     });
 
     // Hydrate direct binary links marked with [data-os-link]
-    all('[data-os-link]').forEach(function (a) {
+    var osLinks = all('[data-os-link]');
+    osLinks.forEach(function (a) {
       var kind = a.getAttribute('data-os-link');
       if (DIRECT_URLS[kind]) {
         a.href = DIRECT_URLS[kind];
@@ -283,6 +307,59 @@
         a.hidden = true;
       }
     });
+
+    if (osLinks.length) {
+      var hideOsLink = function (a) {
+        a.hidden = true;
+        var prev = a.previousElementSibling;
+        if (prev && prev.classList && prev.classList.contains('hero-sub-sep')) {
+          prev.hidden = true;
+        } else {
+          var next = a.nextElementSibling;
+          if (next && next.classList && next.classList.contains('hero-sub-sep')) {
+            next.hidden = true;
+          }
+        }
+      };
+
+      var hasWinLinks = osLinks.some(function (a) {
+        var k = a.getAttribute('data-os-link');
+        return k === 'windows' || k === 'windows-portable';
+      });
+      if (hasWinLinks) {
+        fetchFeed(FEED_BASE + 'release-windows.json').then(function (rel) {
+          if (!rel || !rel.version) return;
+          osLinks.forEach(function (a) {
+            var kind = a.getAttribute('data-os-link');
+            if (kind === 'windows') {
+              a.href = safeBinaryUrl(rel.url, 'windows');
+            } else if (kind === 'windows-portable') {
+              a.href = safeBinaryUrl(rel.portable_url, 'windows-portable');
+            }
+          });
+        });
+      }
+
+      var hasCrossLinks = osLinks.some(function (a) {
+        var k = a.getAttribute('data-os-link');
+        return k === 'macos' || k === 'linux';
+      });
+      if (hasCrossLinks) {
+        fetchFeed(FEED_BASE + 'release.json').then(function (rel) {
+          if (!rel || !rel.version) return;
+          osLinks.forEach(function (a) {
+            var kind = a.getAttribute('data-os-link');
+            if (kind !== 'macos' && kind !== 'linux') return;
+            var plat = (rel.platforms && rel.platforms[kind]) || null;
+            if (plat && plat.url) {
+              a.href = safeBinaryUrl(plat.url, kind);
+            } else if (kind === 'macos' && rel.platforms && !rel.platforms.macos) {
+              hideOsLink(a);
+            }
+          });
+        });
+      }
+    }
   }
 
   window.SwitchrSite = {
